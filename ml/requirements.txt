@@ -1,0 +1,7 @@
+pandas>=1.3
+numpy>=1.21
+scikit-learn>=1.0
+joblib>=1.0
+# Preferred LTR backend. If unavailable, train_ranker.py automatically
+# falls back to GradientBoostingRegressor from scikit-learn.
+lightgbm>=4.0

@@ -1,0 +1,2123 @@
+query,user_goal,product_id,relevance_grade,label_source
+high protein snacks,muscle_gain,pb001,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb002,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb003,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb004,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb005,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb006,2,curated_category_tag_rule
+high protein snacks,muscle_gain,dy001,2,curated_category_tag_rule
+high protein snacks,muscle_gain,dy002,2,curated_category_tag_rule
+high protein snacks,muscle_gain,dy003,1,curated_category_tag_rule
+high protein snacks,muscle_gain,dy004,1,curated_category_tag_rule
+high protein snacks,muscle_gain,dy005,2,curated_category_tag_rule
+high protein snacks,muscle_gain,pt001,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pt002,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pt003,1,curated_category_tag_rule
+high protein snacks,muscle_gain,pt004,1,curated_category_tag_rule
+high protein snacks,muscle_gain,pbt001,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pbt002,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pbt003,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pbt004,1,curated_category_tag_rule
+high protein snacks,muscle_gain,hs001,1,curated_category_tag_rule
+high protein snacks,muscle_gain,hs002,1,curated_category_tag_rule
+high protein snacks,muscle_gain,hs003,3,curated_category_tag_rule
+high protein snacks,muscle_gain,hs004,1,curated_category_tag_rule
+high protein snacks,muscle_gain,hs005,1,curated_category_tag_rule
+high protein snacks,muscle_gain,hs006,3,curated_category_tag_rule
+high protein snacks,muscle_gain,hs007,3,curated_category_tag_rule
+high protein snacks,muscle_gain,hs008,2,curated_category_tag_rule
+high protein snacks,muscle_gain,hs010,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pb008,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pbt003b,3,curated_category_tag_rule
+high protein snacks,muscle_gain,dy003b,2,curated_category_tag_rule
+high protein snacks,muscle_gain,hs011,3,curated_category_tag_rule
+high protein snacks,muscle_gain,pt004b,1,curated_category_tag_rule
+high protein snacks,muscle_gain,pb009,3,curated_category_tag_rule
+high protein snacks,muscle_gain,hs012,2,curated_category_tag_rule
+high protein snacks,muscle_gain,oc001,0,curated_category_tag_rule
+high protein snacks,muscle_gain,oc004b,0,curated_category_tag_rule
+high protein snacks,muscle_gain,oc006,0,curated_category_tag_rule
+high protein snacks,muscle_gain,bi005,0,curated_category_tag_rule
+high protein snacks,muscle_gain,cs003,0,curated_category_tag_rule
+high protein snacks,muscle_gain,cs004,0,curated_category_tag_rule
+protein bar,muscle_gain,pb001,3,curated_category_tag_rule
+protein bar,muscle_gain,pb002,3,curated_category_tag_rule
+protein bar,muscle_gain,pb003,3,curated_category_tag_rule
+protein bar,muscle_gain,pb004,3,curated_category_tag_rule
+protein bar,muscle_gain,pb005,3,curated_category_tag_rule
+protein bar,muscle_gain,pb006,2,curated_category_tag_rule
+protein bar,muscle_gain,dy001,2,curated_category_tag_rule
+protein bar,muscle_gain,dy002,2,curated_category_tag_rule
+protein bar,muscle_gain,dy003,1,curated_category_tag_rule
+protein bar,muscle_gain,dy004,1,curated_category_tag_rule
+protein bar,muscle_gain,dy005,2,curated_category_tag_rule
+protein bar,muscle_gain,pt001,3,curated_category_tag_rule
+protein bar,muscle_gain,pt002,3,curated_category_tag_rule
+protein bar,muscle_gain,pt003,1,curated_category_tag_rule
+protein bar,muscle_gain,pt004,1,curated_category_tag_rule
+protein bar,muscle_gain,pbt001,3,curated_category_tag_rule
+protein bar,muscle_gain,pbt002,3,curated_category_tag_rule
+protein bar,muscle_gain,pbt003,3,curated_category_tag_rule
+protein bar,muscle_gain,pbt004,1,curated_category_tag_rule
+protein bar,muscle_gain,hs001,1,curated_category_tag_rule
+protein bar,muscle_gain,hs002,1,curated_category_tag_rule
+protein bar,muscle_gain,hs003,3,curated_category_tag_rule
+protein bar,muscle_gain,hs004,1,curated_category_tag_rule
+protein bar,muscle_gain,hs005,1,curated_category_tag_rule
+protein bar,muscle_gain,hs006,3,curated_category_tag_rule
+protein bar,muscle_gain,hs007,3,curated_category_tag_rule
+protein bar,muscle_gain,hs008,2,curated_category_tag_rule
+protein bar,muscle_gain,hs010,3,curated_category_tag_rule
+protein bar,muscle_gain,pb008,3,curated_category_tag_rule
+protein bar,muscle_gain,pbt003b,3,curated_category_tag_rule
+protein bar,muscle_gain,dy003b,2,curated_category_tag_rule
+protein bar,muscle_gain,hs011,3,curated_category_tag_rule
+protein bar,muscle_gain,pt004b,1,curated_category_tag_rule
+protein bar,muscle_gain,pb009,3,curated_category_tag_rule
+protein bar,muscle_gain,hs012,2,curated_category_tag_rule
+protein bar,muscle_gain,cs002b,0,curated_category_tag_rule
+protein bar,muscle_gain,ic003,0,curated_category_tag_rule
+protein bar,muscle_gain,oc003,0,curated_category_tag_rule
+protein bar,muscle_gain,mk003,0,curated_category_tag_rule
+protein bar,muscle_gain,oc006,0,curated_category_tag_rule
+protein bar,muscle_gain,bi003,0,curated_category_tag_rule
+gym snacks,muscle_gain,pb001,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb002,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb003,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb004,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb005,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb006,2,curated_category_tag_rule
+gym snacks,muscle_gain,dy001,2,curated_category_tag_rule
+gym snacks,muscle_gain,dy002,2,curated_category_tag_rule
+gym snacks,muscle_gain,dy003,1,curated_category_tag_rule
+gym snacks,muscle_gain,dy004,1,curated_category_tag_rule
+gym snacks,muscle_gain,dy005,2,curated_category_tag_rule
+gym snacks,muscle_gain,pt001,3,curated_category_tag_rule
+gym snacks,muscle_gain,pt002,3,curated_category_tag_rule
+gym snacks,muscle_gain,pt003,1,curated_category_tag_rule
+gym snacks,muscle_gain,pt004,1,curated_category_tag_rule
+gym snacks,muscle_gain,pbt001,3,curated_category_tag_rule
+gym snacks,muscle_gain,pbt002,3,curated_category_tag_rule
+gym snacks,muscle_gain,pbt003,3,curated_category_tag_rule
+gym snacks,muscle_gain,pbt004,1,curated_category_tag_rule
+gym snacks,muscle_gain,hs001,1,curated_category_tag_rule
+gym snacks,muscle_gain,hs002,1,curated_category_tag_rule
+gym snacks,muscle_gain,hs003,3,curated_category_tag_rule
+gym snacks,muscle_gain,hs004,1,curated_category_tag_rule
+gym snacks,muscle_gain,hs005,1,curated_category_tag_rule
+gym snacks,muscle_gain,hs006,3,curated_category_tag_rule
+gym snacks,muscle_gain,hs007,3,curated_category_tag_rule
+gym snacks,muscle_gain,hs008,2,curated_category_tag_rule
+gym snacks,muscle_gain,hs010,3,curated_category_tag_rule
+gym snacks,muscle_gain,pb008,3,curated_category_tag_rule
+gym snacks,muscle_gain,pbt003b,3,curated_category_tag_rule
+gym snacks,muscle_gain,dy003b,2,curated_category_tag_rule
+gym snacks,muscle_gain,hs011,3,curated_category_tag_rule
+gym snacks,muscle_gain,pt004b,1,curated_category_tag_rule
+gym snacks,muscle_gain,pb009,3,curated_category_tag_rule
+gym snacks,muscle_gain,hs012,2,curated_category_tag_rule
+gym snacks,muscle_gain,cs001,0,curated_category_tag_rule
+gym snacks,muscle_gain,cs003,0,curated_category_tag_rule
+gym snacks,muscle_gain,dr005,0,curated_category_tag_rule
+gym snacks,muscle_gain,mk004,0,curated_category_tag_rule
+gym snacks,muscle_gain,ic001,0,curated_category_tag_rule
+gym snacks,muscle_gain,oc001,0,curated_category_tag_rule
+muscle gain food,muscle_gain,pb001,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb002,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb003,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb004,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb005,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb006,2,curated_category_tag_rule
+muscle gain food,muscle_gain,dy001,2,curated_category_tag_rule
+muscle gain food,muscle_gain,dy002,2,curated_category_tag_rule
+muscle gain food,muscle_gain,dy003,1,curated_category_tag_rule
+muscle gain food,muscle_gain,dy004,1,curated_category_tag_rule
+muscle gain food,muscle_gain,dy005,2,curated_category_tag_rule
+muscle gain food,muscle_gain,pt001,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pt002,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pt003,1,curated_category_tag_rule
+muscle gain food,muscle_gain,pt004,1,curated_category_tag_rule
+muscle gain food,muscle_gain,pbt001,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pbt002,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pbt003,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pbt004,1,curated_category_tag_rule
+muscle gain food,muscle_gain,hs001,1,curated_category_tag_rule
+muscle gain food,muscle_gain,hs002,1,curated_category_tag_rule
+muscle gain food,muscle_gain,hs003,3,curated_category_tag_rule
+muscle gain food,muscle_gain,hs004,1,curated_category_tag_rule
+muscle gain food,muscle_gain,hs005,1,curated_category_tag_rule
+muscle gain food,muscle_gain,hs006,3,curated_category_tag_rule
+muscle gain food,muscle_gain,hs007,3,curated_category_tag_rule
+muscle gain food,muscle_gain,hs008,2,curated_category_tag_rule
+muscle gain food,muscle_gain,hs010,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pb008,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pbt003b,3,curated_category_tag_rule
+muscle gain food,muscle_gain,dy003b,2,curated_category_tag_rule
+muscle gain food,muscle_gain,hs011,3,curated_category_tag_rule
+muscle gain food,muscle_gain,pt004b,1,curated_category_tag_rule
+muscle gain food,muscle_gain,pb009,3,curated_category_tag_rule
+muscle gain food,muscle_gain,hs012,2,curated_category_tag_rule
+muscle gain food,muscle_gain,cs004,0,curated_category_tag_rule
+muscle gain food,muscle_gain,cs003,0,curated_category_tag_rule
+muscle gain food,muscle_gain,dr001,0,curated_category_tag_rule
+paneer high protein,muscle_gain,pb001,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb002,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb003,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb004,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb005,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb006,2,curated_category_tag_rule
+paneer high protein,muscle_gain,dy001,2,curated_category_tag_rule
+paneer high protein,muscle_gain,dy002,2,curated_category_tag_rule
+paneer high protein,muscle_gain,dy003,1,curated_category_tag_rule
+paneer high protein,muscle_gain,dy004,1,curated_category_tag_rule
+paneer high protein,muscle_gain,dy005,2,curated_category_tag_rule
+paneer high protein,muscle_gain,pt001,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pt002,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pt003,1,curated_category_tag_rule
+paneer high protein,muscle_gain,pt004,1,curated_category_tag_rule
+paneer high protein,muscle_gain,pbt001,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pbt002,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pbt003,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pbt004,1,curated_category_tag_rule
+paneer high protein,muscle_gain,hs001,1,curated_category_tag_rule
+paneer high protein,muscle_gain,hs002,1,curated_category_tag_rule
+paneer high protein,muscle_gain,hs003,3,curated_category_tag_rule
+paneer high protein,muscle_gain,hs004,1,curated_category_tag_rule
+paneer high protein,muscle_gain,hs005,1,curated_category_tag_rule
+paneer high protein,muscle_gain,hs006,3,curated_category_tag_rule
+paneer high protein,muscle_gain,hs007,3,curated_category_tag_rule
+paneer high protein,muscle_gain,hs008,2,curated_category_tag_rule
+paneer high protein,muscle_gain,hs010,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pb008,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pbt003b,3,curated_category_tag_rule
+paneer high protein,muscle_gain,dy003b,2,curated_category_tag_rule
+paneer high protein,muscle_gain,hs011,3,curated_category_tag_rule
+paneer high protein,muscle_gain,pt004b,1,curated_category_tag_rule
+paneer high protein,muscle_gain,pb009,3,curated_category_tag_rule
+paneer high protein,muscle_gain,hs012,2,curated_category_tag_rule
+paneer high protein,muscle_gain,oc006,0,curated_category_tag_rule
+paneer high protein,muscle_gain,cs002b,0,curated_category_tag_rule
+paneer high protein,muscle_gain,oc003b,0,curated_category_tag_rule
+paneer high protein,muscle_gain,oc005,0,curated_category_tag_rule
+paneer high protein,muscle_gain,bi002b,0,curated_category_tag_rule
+paneer high protein,muscle_gain,dr006,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb001,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb002,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb003,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb004,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb005,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb006,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy001,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy002,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy003,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy004,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy005,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,pt001,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pt002,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pt003,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,pt004,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,pbt001,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pbt002,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pbt003,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pbt004,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs001,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs002,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs003,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs004,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs005,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs006,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs007,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs008,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs010,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb008,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pbt003b,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,dy003b,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs011,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,pt004b,1,curated_category_tag_rule
+peanut butter protein,muscle_gain,pb009,3,curated_category_tag_rule
+peanut butter protein,muscle_gain,hs012,2,curated_category_tag_rule
+peanut butter protein,muscle_gain,oc004b,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,oc003,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,dr008,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,bi002b,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,ic002b,0,curated_category_tag_rule
+peanut butter protein,muscle_gain,dr006,0,curated_category_tag_rule
+tofu protein,muscle_gain,pb001,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb002,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb003,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb004,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb005,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb006,2,curated_category_tag_rule
+tofu protein,muscle_gain,dy001,2,curated_category_tag_rule
+tofu protein,muscle_gain,dy002,2,curated_category_tag_rule
+tofu protein,muscle_gain,dy003,1,curated_category_tag_rule
+tofu protein,muscle_gain,dy004,1,curated_category_tag_rule
+tofu protein,muscle_gain,dy005,2,curated_category_tag_rule
+tofu protein,muscle_gain,pt001,3,curated_category_tag_rule
+tofu protein,muscle_gain,pt002,3,curated_category_tag_rule
+tofu protein,muscle_gain,pt003,1,curated_category_tag_rule
+tofu protein,muscle_gain,pt004,1,curated_category_tag_rule
+tofu protein,muscle_gain,pbt001,3,curated_category_tag_rule
+tofu protein,muscle_gain,pbt002,3,curated_category_tag_rule
+tofu protein,muscle_gain,pbt003,3,curated_category_tag_rule
+tofu protein,muscle_gain,pbt004,1,curated_category_tag_rule
+tofu protein,muscle_gain,hs001,1,curated_category_tag_rule
+tofu protein,muscle_gain,hs002,1,curated_category_tag_rule
+tofu protein,muscle_gain,hs003,3,curated_category_tag_rule
+tofu protein,muscle_gain,hs004,1,curated_category_tag_rule
+tofu protein,muscle_gain,hs005,1,curated_category_tag_rule
+tofu protein,muscle_gain,hs006,3,curated_category_tag_rule
+tofu protein,muscle_gain,hs007,3,curated_category_tag_rule
+tofu protein,muscle_gain,hs008,2,curated_category_tag_rule
+tofu protein,muscle_gain,hs010,3,curated_category_tag_rule
+tofu protein,muscle_gain,pb008,3,curated_category_tag_rule
+tofu protein,muscle_gain,pbt003b,3,curated_category_tag_rule
+tofu protein,muscle_gain,dy003b,2,curated_category_tag_rule
+tofu protein,muscle_gain,hs011,3,curated_category_tag_rule
+tofu protein,muscle_gain,pt004b,1,curated_category_tag_rule
+tofu protein,muscle_gain,pb009,3,curated_category_tag_rule
+tofu protein,muscle_gain,hs012,2,curated_category_tag_rule
+tofu protein,muscle_gain,oc005,0,curated_category_tag_rule
+tofu protein,muscle_gain,cs002b,0,curated_category_tag_rule
+tofu protein,muscle_gain,oc004b,0,curated_category_tag_rule
+tofu protein,muscle_gain,dr004,0,curated_category_tag_rule
+tofu protein,muscle_gain,dr008,0,curated_category_tag_rule
+tofu protein,muscle_gain,dr005,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb001,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb002,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb003,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb004,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb005,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb006,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy001,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy002,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy003,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy004,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy005,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,pt001,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pt002,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pt003,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,pt004,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,pbt001,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pbt002,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pbt003,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pbt004,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs001,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs002,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs003,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs004,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs005,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs006,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs007,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs008,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs010,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb008,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pbt003b,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,dy003b,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs011,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,pt004b,1,curated_category_tag_rule
+high protein yogurt,muscle_gain,pb009,3,curated_category_tag_rule
+high protein yogurt,muscle_gain,hs012,2,curated_category_tag_rule
+high protein yogurt,muscle_gain,oc004b,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,oc003,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,cs002b,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,ic003,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,mk005,0,curated_category_tag_rule
+high protein yogurt,muscle_gain,dr007,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb001,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb002,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb003,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb004,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb005,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb006,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy001,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy002,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy003,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy004,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy005,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,pt001,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pt002,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pt003,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,pt004,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,pbt001,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pbt002,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pbt003,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pbt004,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs001,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs002,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs003,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs004,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs005,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs006,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs007,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs008,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs010,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb008,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pbt003b,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,dy003b,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs011,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,pt004b,1,curated_category_tag_rule
+high protein breakfast,muscle_gain,pb009,3,curated_category_tag_rule
+high protein breakfast,muscle_gain,hs012,2,curated_category_tag_rule
+high protein breakfast,muscle_gain,oc005,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,mk005,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,ic003,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,mk002,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,dr004,0,curated_category_tag_rule
+high protein breakfast,muscle_gain,cs005,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy001,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy002,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy003,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy004,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy005,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,pt001,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,pt002,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,pt003,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,pt004,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc001,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc002,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc003,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc004,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc005,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc006,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr001,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr002,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr003,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr004,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr005,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr006,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs001,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs002,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs003,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs004,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs005,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs006,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs007,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs008,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs010,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr007,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc003b,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,dy003b,2,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs011,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,pt004b,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,hs012,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,dr008,3,curated_category_tag_rule
+low calorie breakfast,weight_loss,oc004b,1,curated_category_tag_rule
+low calorie breakfast,weight_loss,mk002,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,mk004,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,pb003,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,cs005,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,ic004,0,curated_category_tag_rule
+low calorie breakfast,weight_loss,cs002,0,curated_category_tag_rule
+weight loss snack,weight_loss,dy001,3,curated_category_tag_rule
+weight loss snack,weight_loss,dy002,2,curated_category_tag_rule
+weight loss snack,weight_loss,dy003,2,curated_category_tag_rule
+weight loss snack,weight_loss,dy004,2,curated_category_tag_rule
+weight loss snack,weight_loss,dy005,2,curated_category_tag_rule
+weight loss snack,weight_loss,pt001,1,curated_category_tag_rule
+weight loss snack,weight_loss,pt002,2,curated_category_tag_rule
+weight loss snack,weight_loss,pt003,3,curated_category_tag_rule
+weight loss snack,weight_loss,pt004,3,curated_category_tag_rule
+weight loss snack,weight_loss,oc001,2,curated_category_tag_rule
+weight loss snack,weight_loss,oc002,1,curated_category_tag_rule
+weight loss snack,weight_loss,oc003,1,curated_category_tag_rule
+weight loss snack,weight_loss,oc004,2,curated_category_tag_rule
+weight loss snack,weight_loss,oc005,1,curated_category_tag_rule
+weight loss snack,weight_loss,oc006,2,curated_category_tag_rule
+weight loss snack,weight_loss,dr001,2,curated_category_tag_rule
+weight loss snack,weight_loss,dr002,2,curated_category_tag_rule
+weight loss snack,weight_loss,dr003,1,curated_category_tag_rule
+weight loss snack,weight_loss,dr004,3,curated_category_tag_rule
+weight loss snack,weight_loss,dr005,2,curated_category_tag_rule
+weight loss snack,weight_loss,dr006,2,curated_category_tag_rule
+weight loss snack,weight_loss,hs001,1,curated_category_tag_rule
+weight loss snack,weight_loss,hs002,2,curated_category_tag_rule
+weight loss snack,weight_loss,hs003,1,curated_category_tag_rule
+weight loss snack,weight_loss,hs004,1,curated_category_tag_rule
+weight loss snack,weight_loss,hs005,1,curated_category_tag_rule
+weight loss snack,weight_loss,hs006,2,curated_category_tag_rule
+weight loss snack,weight_loss,hs007,1,curated_category_tag_rule
+weight loss snack,weight_loss,hs008,2,curated_category_tag_rule
+weight loss snack,weight_loss,hs010,1,curated_category_tag_rule
+weight loss snack,weight_loss,dr007,3,curated_category_tag_rule
+weight loss snack,weight_loss,oc003b,2,curated_category_tag_rule
+weight loss snack,weight_loss,dy003b,2,curated_category_tag_rule
+weight loss snack,weight_loss,hs011,1,curated_category_tag_rule
+weight loss snack,weight_loss,pt004b,3,curated_category_tag_rule
+weight loss snack,weight_loss,hs012,1,curated_category_tag_rule
+weight loss snack,weight_loss,dr008,3,curated_category_tag_rule
+weight loss snack,weight_loss,oc004b,1,curated_category_tag_rule
+weight loss snack,weight_loss,bi003,0,curated_category_tag_rule
+weight loss snack,weight_loss,bi002,0,curated_category_tag_rule
+weight loss snack,weight_loss,mk002,0,curated_category_tag_rule
+weight loss snack,weight_loss,cs002b,0,curated_category_tag_rule
+weight loss snack,weight_loss,pb006,0,curated_category_tag_rule
+weight loss snack,weight_loss,pbt002,0,curated_category_tag_rule
+light snacks,weight_loss,dy001,3,curated_category_tag_rule
+light snacks,weight_loss,dy002,2,curated_category_tag_rule
+light snacks,weight_loss,dy003,2,curated_category_tag_rule
+light snacks,weight_loss,dy004,2,curated_category_tag_rule
+light snacks,weight_loss,dy005,2,curated_category_tag_rule
+light snacks,weight_loss,pt001,1,curated_category_tag_rule
+light snacks,weight_loss,pt002,2,curated_category_tag_rule
+light snacks,weight_loss,pt003,3,curated_category_tag_rule
+light snacks,weight_loss,pt004,3,curated_category_tag_rule
+light snacks,weight_loss,oc001,2,curated_category_tag_rule
+light snacks,weight_loss,oc002,1,curated_category_tag_rule
+light snacks,weight_loss,oc003,1,curated_category_tag_rule
+light snacks,weight_loss,oc004,2,curated_category_tag_rule
+light snacks,weight_loss,oc005,1,curated_category_tag_rule
+light snacks,weight_loss,oc006,2,curated_category_tag_rule
+light snacks,weight_loss,dr001,2,curated_category_tag_rule
+light snacks,weight_loss,dr002,2,curated_category_tag_rule
+light snacks,weight_loss,dr003,1,curated_category_tag_rule
+light snacks,weight_loss,dr004,3,curated_category_tag_rule
+light snacks,weight_loss,dr005,2,curated_category_tag_rule
+light snacks,weight_loss,dr006,2,curated_category_tag_rule
+light snacks,weight_loss,hs001,1,curated_category_tag_rule
+light snacks,weight_loss,hs002,2,curated_category_tag_rule
+light snacks,weight_loss,hs003,1,curated_category_tag_rule
+light snacks,weight_loss,hs004,1,curated_category_tag_rule
+light snacks,weight_loss,hs005,1,curated_category_tag_rule
+light snacks,weight_loss,hs006,2,curated_category_tag_rule
+light snacks,weight_loss,hs007,1,curated_category_tag_rule
+light snacks,weight_loss,hs008,2,curated_category_tag_rule
+light snacks,weight_loss,hs010,1,curated_category_tag_rule
+light snacks,weight_loss,dr007,3,curated_category_tag_rule
+light snacks,weight_loss,oc003b,2,curated_category_tag_rule
+light snacks,weight_loss,dy003b,2,curated_category_tag_rule
+light snacks,weight_loss,hs011,1,curated_category_tag_rule
+light snacks,weight_loss,pt004b,3,curated_category_tag_rule
+light snacks,weight_loss,hs012,1,curated_category_tag_rule
+light snacks,weight_loss,dr008,3,curated_category_tag_rule
+light snacks,weight_loss,oc004b,1,curated_category_tag_rule
+light snacks,weight_loss,cs004,0,curated_category_tag_rule
+light snacks,weight_loss,cs002,0,curated_category_tag_rule
+light snacks,weight_loss,cs002b,0,curated_category_tag_rule
+light snacks,weight_loss,ic004,0,curated_category_tag_rule
+light snacks,weight_loss,bi001,0,curated_category_tag_rule
+light snacks,weight_loss,pbt003,0,curated_category_tag_rule
+low fat dairy,weight_loss,dy001,3,curated_category_tag_rule
+low fat dairy,weight_loss,dy002,2,curated_category_tag_rule
+low fat dairy,weight_loss,dy003,2,curated_category_tag_rule
+low fat dairy,weight_loss,dy004,2,curated_category_tag_rule
+low fat dairy,weight_loss,dy005,2,curated_category_tag_rule
+low fat dairy,weight_loss,pt001,1,curated_category_tag_rule
+low fat dairy,weight_loss,pt002,2,curated_category_tag_rule
+low fat dairy,weight_loss,pt003,3,curated_category_tag_rule
+low fat dairy,weight_loss,pt004,3,curated_category_tag_rule
+low fat dairy,weight_loss,oc001,2,curated_category_tag_rule
+low fat dairy,weight_loss,oc002,1,curated_category_tag_rule
+low fat dairy,weight_loss,oc003,1,curated_category_tag_rule
+low fat dairy,weight_loss,oc004,2,curated_category_tag_rule
+low fat dairy,weight_loss,oc005,1,curated_category_tag_rule
+low fat dairy,weight_loss,oc006,2,curated_category_tag_rule
+low fat dairy,weight_loss,dr001,2,curated_category_tag_rule
+low fat dairy,weight_loss,dr002,2,curated_category_tag_rule
+low fat dairy,weight_loss,dr003,1,curated_category_tag_rule
+low fat dairy,weight_loss,dr004,3,curated_category_tag_rule
+low fat dairy,weight_loss,dr005,2,curated_category_tag_rule
+low fat dairy,weight_loss,dr006,2,curated_category_tag_rule
+low fat dairy,weight_loss,hs001,1,curated_category_tag_rule
+low fat dairy,weight_loss,hs002,2,curated_category_tag_rule
+low fat dairy,weight_loss,hs003,1,curated_category_tag_rule
+low fat dairy,weight_loss,hs004,1,curated_category_tag_rule
+low fat dairy,weight_loss,hs005,1,curated_category_tag_rule
+low fat dairy,weight_loss,hs006,2,curated_category_tag_rule
+low fat dairy,weight_loss,hs007,1,curated_category_tag_rule
+low fat dairy,weight_loss,hs008,2,curated_category_tag_rule
+low fat dairy,weight_loss,hs010,1,curated_category_tag_rule
+low fat dairy,weight_loss,dr007,3,curated_category_tag_rule
+low fat dairy,weight_loss,oc003b,2,curated_category_tag_rule
+low fat dairy,weight_loss,dy003b,2,curated_category_tag_rule
+low fat dairy,weight_loss,hs011,1,curated_category_tag_rule
+low fat dairy,weight_loss,pt004b,3,curated_category_tag_rule
+low fat dairy,weight_loss,hs012,1,curated_category_tag_rule
+low fat dairy,weight_loss,dr008,3,curated_category_tag_rule
+low fat dairy,weight_loss,oc004b,1,curated_category_tag_rule
+low fat dairy,weight_loss,pbt003,0,curated_category_tag_rule
+low fat dairy,weight_loss,pb008,0,curated_category_tag_rule
+low fat dairy,weight_loss,ic003,0,curated_category_tag_rule
+low fat dairy,weight_loss,ic002,0,curated_category_tag_rule
+low fat dairy,weight_loss,pb006,0,curated_category_tag_rule
+low fat dairy,weight_loss,bi002b,0,curated_category_tag_rule
+low calorie snack,weight_loss,dy001,3,curated_category_tag_rule
+low calorie snack,weight_loss,dy002,2,curated_category_tag_rule
+low calorie snack,weight_loss,dy003,2,curated_category_tag_rule
+low calorie snack,weight_loss,dy004,2,curated_category_tag_rule
+low calorie snack,weight_loss,dy005,2,curated_category_tag_rule
+low calorie snack,weight_loss,pt001,1,curated_category_tag_rule
+low calorie snack,weight_loss,pt002,2,curated_category_tag_rule
+low calorie snack,weight_loss,pt003,3,curated_category_tag_rule
+low calorie snack,weight_loss,pt004,3,curated_category_tag_rule
+low calorie snack,weight_loss,oc001,2,curated_category_tag_rule
+low calorie snack,weight_loss,oc002,1,curated_category_tag_rule
+low calorie snack,weight_loss,oc003,1,curated_category_tag_rule
+low calorie snack,weight_loss,oc004,2,curated_category_tag_rule
+low calorie snack,weight_loss,oc005,1,curated_category_tag_rule
+low calorie snack,weight_loss,oc006,2,curated_category_tag_rule
+low calorie snack,weight_loss,dr001,2,curated_category_tag_rule
+low calorie snack,weight_loss,dr002,2,curated_category_tag_rule
+low calorie snack,weight_loss,dr003,1,curated_category_tag_rule
+low calorie snack,weight_loss,dr004,3,curated_category_tag_rule
+low calorie snack,weight_loss,dr005,2,curated_category_tag_rule
+low calorie snack,weight_loss,dr006,2,curated_category_tag_rule
+low calorie snack,weight_loss,hs001,1,curated_category_tag_rule
+low calorie snack,weight_loss,hs002,2,curated_category_tag_rule
+low calorie snack,weight_loss,hs003,1,curated_category_tag_rule
+low calorie snack,weight_loss,hs004,1,curated_category_tag_rule
+low calorie snack,weight_loss,hs005,1,curated_category_tag_rule
+low calorie snack,weight_loss,hs006,2,curated_category_tag_rule
+low calorie snack,weight_loss,hs007,1,curated_category_tag_rule
+low calorie snack,weight_loss,hs008,2,curated_category_tag_rule
+low calorie snack,weight_loss,hs010,1,curated_category_tag_rule
+low calorie snack,weight_loss,dr007,3,curated_category_tag_rule
+low calorie snack,weight_loss,oc003b,2,curated_category_tag_rule
+low calorie snack,weight_loss,dy003b,2,curated_category_tag_rule
+low calorie snack,weight_loss,hs011,1,curated_category_tag_rule
+low calorie snack,weight_loss,pt004b,3,curated_category_tag_rule
+low calorie snack,weight_loss,hs012,1,curated_category_tag_rule
+low calorie snack,weight_loss,dr008,3,curated_category_tag_rule
+low calorie snack,weight_loss,oc004b,1,curated_category_tag_rule
+low calorie snack,weight_loss,pb003,0,curated_category_tag_rule
+low calorie snack,weight_loss,ic002b,0,curated_category_tag_rule
+low calorie snack,weight_loss,pb001,0,curated_category_tag_rule
+low calorie snack,weight_loss,pbt002,0,curated_category_tag_rule
+low calorie snack,weight_loss,pbt004,0,curated_category_tag_rule
+low calorie snack,weight_loss,pbt003b,0,curated_category_tag_rule
+diet food,weight_loss,dy001,3,curated_category_tag_rule
+diet food,weight_loss,dy002,2,curated_category_tag_rule
+diet food,weight_loss,dy003,2,curated_category_tag_rule
+diet food,weight_loss,dy004,2,curated_category_tag_rule
+diet food,weight_loss,dy005,2,curated_category_tag_rule
+diet food,weight_loss,pt001,1,curated_category_tag_rule
+diet food,weight_loss,pt002,2,curated_category_tag_rule
+diet food,weight_loss,pt003,3,curated_category_tag_rule
+diet food,weight_loss,pt004,3,curated_category_tag_rule
+diet food,weight_loss,oc001,2,curated_category_tag_rule
+diet food,weight_loss,oc002,1,curated_category_tag_rule
+diet food,weight_loss,oc003,1,curated_category_tag_rule
+diet food,weight_loss,oc004,2,curated_category_tag_rule
+diet food,weight_loss,oc005,1,curated_category_tag_rule
+diet food,weight_loss,oc006,2,curated_category_tag_rule
+diet food,weight_loss,dr001,2,curated_category_tag_rule
+diet food,weight_loss,dr002,2,curated_category_tag_rule
+diet food,weight_loss,dr003,1,curated_category_tag_rule
+diet food,weight_loss,dr004,3,curated_category_tag_rule
+diet food,weight_loss,dr005,2,curated_category_tag_rule
+diet food,weight_loss,dr006,2,curated_category_tag_rule
+diet food,weight_loss,hs001,1,curated_category_tag_rule
+diet food,weight_loss,hs002,2,curated_category_tag_rule
+diet food,weight_loss,hs003,1,curated_category_tag_rule
+diet food,weight_loss,hs004,1,curated_category_tag_rule
+diet food,weight_loss,hs005,1,curated_category_tag_rule
+diet food,weight_loss,hs006,2,curated_category_tag_rule
+diet food,weight_loss,hs007,1,curated_category_tag_rule
+diet food,weight_loss,hs008,2,curated_category_tag_rule
+diet food,weight_loss,hs010,1,curated_category_tag_rule
+diet food,weight_loss,dr007,3,curated_category_tag_rule
+diet food,weight_loss,oc003b,2,curated_category_tag_rule
+diet food,weight_loss,dy003b,2,curated_category_tag_rule
+diet food,weight_loss,hs011,1,curated_category_tag_rule
+diet food,weight_loss,pt004b,3,curated_category_tag_rule
+diet food,weight_loss,hs012,1,curated_category_tag_rule
+diet food,weight_loss,dr008,3,curated_category_tag_rule
+diet food,weight_loss,oc004b,1,curated_category_tag_rule
+diet food,weight_loss,pb004,0,curated_category_tag_rule
+diet food,weight_loss,ic004,0,curated_category_tag_rule
+diet food,weight_loss,pb003,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy001,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy002,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy003,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy004,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy005,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,pt001,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,pt002,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,pt003,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,pt004,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc001,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc002,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc003,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc004,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc005,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc006,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr001,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr002,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr003,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr004,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr005,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr006,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs001,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs002,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs003,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs004,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs005,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs006,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs007,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs008,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs010,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr007,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc003b,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,dy003b,2,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs011,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,pt004b,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,hs012,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,dr008,3,curated_category_tag_rule
+low calorie yogurt,weight_loss,oc004b,1,curated_category_tag_rule
+low calorie yogurt,weight_loss,pbt001,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,ic001,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,ic003,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,ic002b,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,ic004,0,curated_category_tag_rule
+low calorie yogurt,weight_loss,pbt003b,0,curated_category_tag_rule
+low sugar drinks,low_sugar,dy001,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dy002,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dy003,2,curated_category_tag_rule
+low sugar drinks,low_sugar,dy004,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dy005,2,curated_category_tag_rule
+low sugar drinks,low_sugar,bi001,2,curated_category_tag_rule
+low sugar drinks,low_sugar,bi002,1,curated_category_tag_rule
+low sugar drinks,low_sugar,bi003,1,curated_category_tag_rule
+low sugar drinks,low_sugar,bi004,1,curated_category_tag_rule
+low sugar drinks,low_sugar,bi005,1,curated_category_tag_rule
+low sugar drinks,low_sugar,ic001,3,curated_category_tag_rule
+low sugar drinks,low_sugar,ic002,1,curated_category_tag_rule
+low sugar drinks,low_sugar,ic003,2,curated_category_tag_rule
+low sugar drinks,low_sugar,ic004,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dr001,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dr002,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dr003,2,curated_category_tag_rule
+low sugar drinks,low_sugar,dr004,3,curated_category_tag_rule
+low sugar drinks,low_sugar,dr005,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dr006,1,curated_category_tag_rule
+low sugar drinks,low_sugar,hs001,1,curated_category_tag_rule
+low sugar drinks,low_sugar,hs002,2,curated_category_tag_rule
+low sugar drinks,low_sugar,hs003,3,curated_category_tag_rule
+low sugar drinks,low_sugar,hs004,3,curated_category_tag_rule
+low sugar drinks,low_sugar,hs005,1,curated_category_tag_rule
+low sugar drinks,low_sugar,hs006,3,curated_category_tag_rule
+low sugar drinks,low_sugar,hs007,3,curated_category_tag_rule
+low sugar drinks,low_sugar,hs008,1,curated_category_tag_rule
+low sugar drinks,low_sugar,hs010,1,curated_category_tag_rule
+low sugar drinks,low_sugar,dr007,3,curated_category_tag_rule
+low sugar drinks,low_sugar,dy003b,1,curated_category_tag_rule
+low sugar drinks,low_sugar,hs011,1,curated_category_tag_rule
+low sugar drinks,low_sugar,bi002b,1,curated_category_tag_rule
+low sugar drinks,low_sugar,ic002b,3,curated_category_tag_rule
+low sugar drinks,low_sugar,hs012,2,curated_category_tag_rule
+low sugar drinks,low_sugar,dr008,3,curated_category_tag_rule
+low sugar drinks,low_sugar,oc006,0,curated_category_tag_rule
+low sugar drinks,low_sugar,pt002,0,curated_category_tag_rule
+low sugar drinks,low_sugar,mk004,0,curated_category_tag_rule
+low sugar drinks,low_sugar,pbt002,0,curated_category_tag_rule
+low sugar drinks,low_sugar,mk002,0,curated_category_tag_rule
+low sugar drinks,low_sugar,cs003,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy001,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy002,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy003,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy004,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy005,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi001,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi002,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi003,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi004,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi005,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,ic001,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,ic002,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,ic003,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,ic004,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr001,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr002,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr003,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr004,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr005,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr006,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs001,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs002,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs003,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs004,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs005,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs006,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs007,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs008,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs010,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr007,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,dy003b,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs011,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,bi002b,1,curated_category_tag_rule
+low sugar yogurt,low_sugar,ic002b,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,hs012,2,curated_category_tag_rule
+low sugar yogurt,low_sugar,dr008,3,curated_category_tag_rule
+low sugar yogurt,low_sugar,oc002,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,oc006,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,pbt002,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,pbt003,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,oc004,0,curated_category_tag_rule
+low sugar yogurt,low_sugar,cs003,0,curated_category_tag_rule
+low sugar snacks,low_sugar,dy001,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dy002,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dy003,2,curated_category_tag_rule
+low sugar snacks,low_sugar,dy004,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dy005,2,curated_category_tag_rule
+low sugar snacks,low_sugar,bi001,2,curated_category_tag_rule
+low sugar snacks,low_sugar,bi002,1,curated_category_tag_rule
+low sugar snacks,low_sugar,bi003,1,curated_category_tag_rule
+low sugar snacks,low_sugar,bi004,1,curated_category_tag_rule
+low sugar snacks,low_sugar,bi005,1,curated_category_tag_rule
+low sugar snacks,low_sugar,ic001,3,curated_category_tag_rule
+low sugar snacks,low_sugar,ic002,1,curated_category_tag_rule
+low sugar snacks,low_sugar,ic003,2,curated_category_tag_rule
+low sugar snacks,low_sugar,ic004,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dr001,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dr002,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dr003,2,curated_category_tag_rule
+low sugar snacks,low_sugar,dr004,3,curated_category_tag_rule
+low sugar snacks,low_sugar,dr005,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dr006,1,curated_category_tag_rule
+low sugar snacks,low_sugar,hs001,1,curated_category_tag_rule
+low sugar snacks,low_sugar,hs002,2,curated_category_tag_rule
+low sugar snacks,low_sugar,hs003,3,curated_category_tag_rule
+low sugar snacks,low_sugar,hs004,3,curated_category_tag_rule
+low sugar snacks,low_sugar,hs005,1,curated_category_tag_rule
+low sugar snacks,low_sugar,hs006,3,curated_category_tag_rule
+low sugar snacks,low_sugar,hs007,3,curated_category_tag_rule
+low sugar snacks,low_sugar,hs008,1,curated_category_tag_rule
+low sugar snacks,low_sugar,hs010,1,curated_category_tag_rule
+low sugar snacks,low_sugar,dr007,3,curated_category_tag_rule
+low sugar snacks,low_sugar,dy003b,1,curated_category_tag_rule
+low sugar snacks,low_sugar,hs011,1,curated_category_tag_rule
+low sugar snacks,low_sugar,bi002b,1,curated_category_tag_rule
+low sugar snacks,low_sugar,ic002b,3,curated_category_tag_rule
+low sugar snacks,low_sugar,hs012,2,curated_category_tag_rule
+low sugar snacks,low_sugar,dr008,3,curated_category_tag_rule
+low sugar snacks,low_sugar,cs002,0,curated_category_tag_rule
+low sugar snacks,low_sugar,oc006,0,curated_category_tag_rule
+low sugar snacks,low_sugar,oc004,0,curated_category_tag_rule
+low sugar snacks,low_sugar,pbt003,0,curated_category_tag_rule
+low sugar snacks,low_sugar,pb009,0,curated_category_tag_rule
+low sugar snacks,low_sugar,pb003,0,curated_category_tag_rule
+sugar free dessert,low_sugar,dy001,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dy002,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dy003,2,curated_category_tag_rule
+sugar free dessert,low_sugar,dy004,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dy005,2,curated_category_tag_rule
+sugar free dessert,low_sugar,bi001,2,curated_category_tag_rule
+sugar free dessert,low_sugar,bi002,1,curated_category_tag_rule
+sugar free dessert,low_sugar,bi003,1,curated_category_tag_rule
+sugar free dessert,low_sugar,bi004,1,curated_category_tag_rule
+sugar free dessert,low_sugar,bi005,1,curated_category_tag_rule
+sugar free dessert,low_sugar,ic001,3,curated_category_tag_rule
+sugar free dessert,low_sugar,ic002,1,curated_category_tag_rule
+sugar free dessert,low_sugar,ic003,2,curated_category_tag_rule
+sugar free dessert,low_sugar,ic004,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dr001,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dr002,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dr003,2,curated_category_tag_rule
+sugar free dessert,low_sugar,dr004,3,curated_category_tag_rule
+sugar free dessert,low_sugar,dr005,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dr006,1,curated_category_tag_rule
+sugar free dessert,low_sugar,hs001,1,curated_category_tag_rule
+sugar free dessert,low_sugar,hs002,2,curated_category_tag_rule
+sugar free dessert,low_sugar,hs003,3,curated_category_tag_rule
+sugar free dessert,low_sugar,hs004,3,curated_category_tag_rule
+sugar free dessert,low_sugar,hs005,1,curated_category_tag_rule
+sugar free dessert,low_sugar,hs006,3,curated_category_tag_rule
+sugar free dessert,low_sugar,hs007,3,curated_category_tag_rule
+sugar free dessert,low_sugar,hs008,1,curated_category_tag_rule
+sugar free dessert,low_sugar,hs010,1,curated_category_tag_rule
+sugar free dessert,low_sugar,dr007,3,curated_category_tag_rule
+sugar free dessert,low_sugar,dy003b,1,curated_category_tag_rule
+sugar free dessert,low_sugar,hs011,1,curated_category_tag_rule
+sugar free dessert,low_sugar,bi002b,1,curated_category_tag_rule
+sugar free dessert,low_sugar,ic002b,3,curated_category_tag_rule
+sugar free dessert,low_sugar,hs012,2,curated_category_tag_rule
+sugar free dessert,low_sugar,dr008,3,curated_category_tag_rule
+sugar free dessert,low_sugar,pbt004,0,curated_category_tag_rule
+sugar free dessert,low_sugar,pbt001,0,curated_category_tag_rule
+sugar free dessert,low_sugar,mk005,0,curated_category_tag_rule
+sugar free dessert,low_sugar,pb002,0,curated_category_tag_rule
+sugar free dessert,low_sugar,pb004,0,curated_category_tag_rule
+sugar free dessert,low_sugar,pb003,0,curated_category_tag_rule
+no added sugar,low_sugar,dy001,1,curated_category_tag_rule
+no added sugar,low_sugar,dy002,1,curated_category_tag_rule
+no added sugar,low_sugar,dy003,2,curated_category_tag_rule
+no added sugar,low_sugar,dy004,1,curated_category_tag_rule
+no added sugar,low_sugar,dy005,2,curated_category_tag_rule
+no added sugar,low_sugar,bi001,2,curated_category_tag_rule
+no added sugar,low_sugar,bi002,1,curated_category_tag_rule
+no added sugar,low_sugar,bi003,1,curated_category_tag_rule
+no added sugar,low_sugar,bi004,1,curated_category_tag_rule
+no added sugar,low_sugar,bi005,1,curated_category_tag_rule
+no added sugar,low_sugar,ic001,3,curated_category_tag_rule
+no added sugar,low_sugar,ic002,1,curated_category_tag_rule
+no added sugar,low_sugar,ic003,2,curated_category_tag_rule
+no added sugar,low_sugar,ic004,1,curated_category_tag_rule
+no added sugar,low_sugar,dr001,1,curated_category_tag_rule
+no added sugar,low_sugar,dr002,1,curated_category_tag_rule
+no added sugar,low_sugar,dr003,2,curated_category_tag_rule
+no added sugar,low_sugar,dr004,3,curated_category_tag_rule
+no added sugar,low_sugar,dr005,1,curated_category_tag_rule
+no added sugar,low_sugar,dr006,1,curated_category_tag_rule
+no added sugar,low_sugar,hs001,1,curated_category_tag_rule
+no added sugar,low_sugar,hs002,2,curated_category_tag_rule
+no added sugar,low_sugar,hs003,3,curated_category_tag_rule
+no added sugar,low_sugar,hs004,3,curated_category_tag_rule
+no added sugar,low_sugar,hs005,1,curated_category_tag_rule
+no added sugar,low_sugar,hs006,3,curated_category_tag_rule
+no added sugar,low_sugar,hs007,3,curated_category_tag_rule
+no added sugar,low_sugar,hs008,1,curated_category_tag_rule
+no added sugar,low_sugar,hs010,1,curated_category_tag_rule
+no added sugar,low_sugar,dr007,3,curated_category_tag_rule
+no added sugar,low_sugar,dy003b,1,curated_category_tag_rule
+no added sugar,low_sugar,hs011,1,curated_category_tag_rule
+no added sugar,low_sugar,bi002b,1,curated_category_tag_rule
+no added sugar,low_sugar,ic002b,3,curated_category_tag_rule
+no added sugar,low_sugar,hs012,2,curated_category_tag_rule
+no added sugar,low_sugar,dr008,3,curated_category_tag_rule
+no added sugar,low_sugar,oc006,0,curated_category_tag_rule
+no added sugar,low_sugar,pb003,0,curated_category_tag_rule
+no added sugar,low_sugar,oc003b,0,curated_category_tag_rule
+no added sugar,low_sugar,mk004,0,curated_category_tag_rule
+no added sugar,low_sugar,cs004,0,curated_category_tag_rule
+no added sugar,low_sugar,oc004,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy001,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy002,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy003,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy004,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy005,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi001,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi002,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi003,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi004,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi005,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,ic001,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,ic002,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,ic003,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,ic004,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr001,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr002,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr003,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr004,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr005,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr006,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs001,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs002,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs003,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs004,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs005,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs006,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs007,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs008,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs010,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr007,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,dy003b,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs011,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,bi002b,1,curated_category_tag_rule
+low sugar breakfast,low_sugar,ic002b,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,hs012,2,curated_category_tag_rule
+low sugar breakfast,low_sugar,dr008,3,curated_category_tag_rule
+low sugar breakfast,low_sugar,cs003,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,mk003,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,pb005,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,cs002b,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,mk004,0,curated_category_tag_rule
+low sugar breakfast,low_sugar,pbt003b,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy001,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy002,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy003,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy004,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy005,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi001,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi002,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi003,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi004,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi005,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,ic001,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,ic002,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,ic003,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,ic004,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr001,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr002,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr003,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr004,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr005,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr006,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs001,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs002,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs003,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs004,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs005,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs006,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs007,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs008,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs010,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr007,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,dy003b,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs011,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,bi002b,1,curated_category_tag_rule
+sugar free kulfi,low_sugar,ic002b,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,hs012,2,curated_category_tag_rule
+sugar free kulfi,low_sugar,dr008,3,curated_category_tag_rule
+sugar free kulfi,low_sugar,mk005,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,pb008,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,oc003b,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,cs001,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,cs002b,0,curated_category_tag_rule
+sugar free kulfi,low_sugar,oc001,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy001,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy002,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy003,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy004,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy005,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pt001,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pt002,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pt003,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pt004,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,mk001,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,mk002,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,mk003,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,mk004,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc001,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc002,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc003,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc004,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc005,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc006,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr001,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr002,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr003,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr004,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr005,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr006,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs001,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs002,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs003,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs004,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs005,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs006,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs007,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs008,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs010,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr007,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc003b,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dy003b,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs011,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,mk005,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pt004b,2,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,hs012,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,dr008,3,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,oc004b,1,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,cs005,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,cs004,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,cs003,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pb001,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,pbt004,0,curated_category_tag_rule
+diabetic friendly snacks,diabetic_friendly,bi004,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy001,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy002,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy003,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy004,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy005,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pt001,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pt002,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pt003,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pt004,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,mk001,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,mk002,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,mk003,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,mk004,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc001,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc002,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc003,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc004,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc005,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc006,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr001,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr002,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr003,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr004,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr005,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr006,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs001,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs002,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs003,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs004,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs005,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs006,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs007,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs008,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs010,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr007,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc003b,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dy003b,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs011,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,mk005,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pt004b,2,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,hs012,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,dr008,3,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,oc004b,1,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pb003,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,bi001,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pb005,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,bi002b,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,cs002,0,curated_category_tag_rule
+sugar free dessert,diabetic_friendly,pbt001,0,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy001,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy002,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy003,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy004,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy005,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,pt001,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,pt002,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,pt003,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,pt004,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,mk001,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,mk002,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,mk003,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,mk004,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc001,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc002,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc003,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc004,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc005,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc006,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr001,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr002,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr003,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr004,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr005,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr006,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs001,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs002,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs003,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs004,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs005,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs006,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs007,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs008,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs010,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr007,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc003b,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,dy003b,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs011,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,mk005,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,pt004b,2,curated_category_tag_rule
+diabetic food,diabetic_friendly,hs012,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,dr008,3,curated_category_tag_rule
+diabetic food,diabetic_friendly,oc004b,1,curated_category_tag_rule
+diabetic food,diabetic_friendly,ic002b,0,curated_category_tag_rule
+diabetic food,diabetic_friendly,bi002,0,curated_category_tag_rule
+diabetic food,diabetic_friendly,cs005,0,curated_category_tag_rule
+diabetic food,diabetic_friendly,ic001,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy001,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy002,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy003,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy004,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy005,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pt001,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pt002,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pt003,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pt004,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,mk001,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,mk002,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,mk003,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,mk004,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc001,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc002,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc003,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc004,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc005,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc006,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr001,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr002,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr003,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr004,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr005,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr006,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs001,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs002,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs003,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs004,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs005,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs006,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs007,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs008,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs010,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr007,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc003b,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dy003b,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs011,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,mk005,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pt004b,2,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,hs012,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,dr008,3,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,oc004b,1,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,cs002b,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pbt003,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pb008,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,pb003,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,ic004,0,curated_category_tag_rule
+low sugar diabetic,diabetic_friendly,bi002,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy001,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy002,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy003,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy004,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy005,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pt001,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pt002,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pt003,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pt004,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,mk001,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,mk002,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,mk003,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,mk004,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc001,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc002,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc003,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc004,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc005,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc006,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr001,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr002,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr003,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr004,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr005,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr006,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs001,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs002,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs003,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs004,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs005,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs006,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs007,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs008,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs010,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr007,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc003b,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dy003b,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs011,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,mk005,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pt004b,2,curated_category_tag_rule
+diabetes snack,diabetic_friendly,hs012,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,dr008,3,curated_category_tag_rule
+diabetes snack,diabetic_friendly,oc004b,1,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pbt004,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,bi005,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,cs002,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,pb008,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,bi003,0,curated_category_tag_rule
+diabetes snack,diabetic_friendly,cs005,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy001,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy002,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy003,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy004,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy005,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,pt001,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,pt002,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,pt003,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,pt004,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,mk001,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,mk002,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,mk003,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,mk004,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc001,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc002,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc003,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc004,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc005,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc006,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr001,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr002,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr003,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr004,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr005,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr006,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs001,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs002,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs003,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs004,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs005,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs006,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs007,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs008,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs010,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr007,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc003b,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,dy003b,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs011,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,mk005,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,pt004b,2,curated_category_tag_rule
+low carb snack,diabetic_friendly,hs012,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,dr008,3,curated_category_tag_rule
+low carb snack,diabetic_friendly,oc004b,1,curated_category_tag_rule
+low carb snack,diabetic_friendly,cs001,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,cs005,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,ic001,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,ic002,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,bi003,0,curated_category_tag_rule
+low carb snack,diabetic_friendly,pb002,0,curated_category_tag_rule
+budget protein under 150,budget_protein,pb001,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pb002,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pb003,2,curated_category_tag_rule
+budget protein under 150,budget_protein,pb004,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pb005,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pb006,3,curated_category_tag_rule
+budget protein under 150,budget_protein,dy001,3,curated_category_tag_rule
+budget protein under 150,budget_protein,dy002,2,curated_category_tag_rule
+budget protein under 150,budget_protein,dy003,1,curated_category_tag_rule
+budget protein under 150,budget_protein,dy004,1,curated_category_tag_rule
+budget protein under 150,budget_protein,dy005,2,curated_category_tag_rule
+budget protein under 150,budget_protein,mk001,1,curated_category_tag_rule
+budget protein under 150,budget_protein,mk002,1,curated_category_tag_rule
+budget protein under 150,budget_protein,mk003,1,curated_category_tag_rule
+budget protein under 150,budget_protein,mk004,1,curated_category_tag_rule
+budget protein under 150,budget_protein,pbt001,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pbt002,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pbt003,2,curated_category_tag_rule
+budget protein under 150,budget_protein,pbt004,1,curated_category_tag_rule
+budget protein under 150,budget_protein,hs001,1,curated_category_tag_rule
+budget protein under 150,budget_protein,hs002,2,curated_category_tag_rule
+budget protein under 150,budget_protein,hs003,3,curated_category_tag_rule
+budget protein under 150,budget_protein,hs004,1,curated_category_tag_rule
+budget protein under 150,budget_protein,hs005,1,curated_category_tag_rule
+budget protein under 150,budget_protein,hs006,3,curated_category_tag_rule
+budget protein under 150,budget_protein,hs007,3,curated_category_tag_rule
+budget protein under 150,budget_protein,hs008,3,curated_category_tag_rule
+budget protein under 150,budget_protein,hs010,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pb008,3,curated_category_tag_rule
+budget protein under 150,budget_protein,pbt003b,3,curated_category_tag_rule
+budget protein under 150,budget_protein,dy003b,2,curated_category_tag_rule
+budget protein under 150,budget_protein,hs011,2,curated_category_tag_rule
+budget protein under 150,budget_protein,mk005,1,curated_category_tag_rule
+budget protein under 150,budget_protein,pb009,2,curated_category_tag_rule
+budget protein under 150,budget_protein,hs012,3,curated_category_tag_rule
+budget protein under 150,budget_protein,cs002b,0,curated_category_tag_rule
+budget protein under 150,budget_protein,ic003,0,curated_category_tag_rule
+budget protein under 150,budget_protein,pt002,0,curated_category_tag_rule
+budget protein under 150,budget_protein,bi003,0,curated_category_tag_rule
+budget protein under 150,budget_protein,dr008,0,curated_category_tag_rule
+budget protein under 150,budget_protein,oc004b,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb001,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb002,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb003,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb004,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb005,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb006,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy001,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy002,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy003,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy004,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy005,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,mk001,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,mk002,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,mk003,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,mk004,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pbt001,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pbt002,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pbt003,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pbt004,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs001,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs002,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs003,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs004,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs005,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs006,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs007,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs008,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs010,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb008,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pbt003b,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dy003b,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs011,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,mk005,1,curated_category_tag_rule
+cheap high protein snacks,budget_protein,pb009,2,curated_category_tag_rule
+cheap high protein snacks,budget_protein,hs012,3,curated_category_tag_rule
+cheap high protein snacks,budget_protein,oc003b,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,cs003,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,cs001,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,oc003,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,oc004b,0,curated_category_tag_rule
+cheap high protein snacks,budget_protein,dr003,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb001,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb002,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb003,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb004,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb005,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb006,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy001,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy002,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy003,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy004,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy005,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,mk001,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,mk002,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,mk003,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,mk004,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pbt001,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pbt002,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pbt003,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pbt004,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs001,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs002,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs003,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs004,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs005,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs006,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs007,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs008,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs010,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb008,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pbt003b,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,dy003b,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs011,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,mk005,1,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pb009,2,curated_category_tag_rule
+protein under 100 rupees,budget_protein,hs012,3,curated_category_tag_rule
+protein under 100 rupees,budget_protein,cs002b,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pt001,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,pt002,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,oc003b,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,bi004,0,curated_category_tag_rule
+protein under 100 rupees,budget_protein,bi001,0,curated_category_tag_rule
+affordable gym snack,budget_protein,pb001,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pb002,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pb003,2,curated_category_tag_rule
+affordable gym snack,budget_protein,pb004,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pb005,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pb006,3,curated_category_tag_rule
+affordable gym snack,budget_protein,dy001,3,curated_category_tag_rule
+affordable gym snack,budget_protein,dy002,2,curated_category_tag_rule
+affordable gym snack,budget_protein,dy003,1,curated_category_tag_rule
+affordable gym snack,budget_protein,dy004,1,curated_category_tag_rule
+affordable gym snack,budget_protein,dy005,2,curated_category_tag_rule
+affordable gym snack,budget_protein,mk001,1,curated_category_tag_rule
+affordable gym snack,budget_protein,mk002,1,curated_category_tag_rule
+affordable gym snack,budget_protein,mk003,1,curated_category_tag_rule
+affordable gym snack,budget_protein,mk004,1,curated_category_tag_rule
+affordable gym snack,budget_protein,pbt001,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pbt002,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pbt003,2,curated_category_tag_rule
+affordable gym snack,budget_protein,pbt004,1,curated_category_tag_rule
+affordable gym snack,budget_protein,hs001,1,curated_category_tag_rule
+affordable gym snack,budget_protein,hs002,2,curated_category_tag_rule
+affordable gym snack,budget_protein,hs003,3,curated_category_tag_rule
+affordable gym snack,budget_protein,hs004,1,curated_category_tag_rule
+affordable gym snack,budget_protein,hs005,1,curated_category_tag_rule
+affordable gym snack,budget_protein,hs006,3,curated_category_tag_rule
+affordable gym snack,budget_protein,hs007,3,curated_category_tag_rule
+affordable gym snack,budget_protein,hs008,3,curated_category_tag_rule
+affordable gym snack,budget_protein,hs010,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pb008,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pbt003b,3,curated_category_tag_rule
+affordable gym snack,budget_protein,dy003b,2,curated_category_tag_rule
+affordable gym snack,budget_protein,hs011,2,curated_category_tag_rule
+affordable gym snack,budget_protein,mk005,1,curated_category_tag_rule
+affordable gym snack,budget_protein,pb009,2,curated_category_tag_rule
+affordable gym snack,budget_protein,hs012,3,curated_category_tag_rule
+affordable gym snack,budget_protein,pt002,0,curated_category_tag_rule
+affordable gym snack,budget_protein,dr006,0,curated_category_tag_rule
+affordable gym snack,budget_protein,dr005,0,curated_category_tag_rule
+affordable gym snack,budget_protein,bi003,0,curated_category_tag_rule
+affordable gym snack,budget_protein,oc001,0,curated_category_tag_rule
+affordable gym snack,budget_protein,ic002,0,curated_category_tag_rule
+value protein snack,budget_protein,pb001,3,curated_category_tag_rule
+value protein snack,budget_protein,pb002,3,curated_category_tag_rule
+value protein snack,budget_protein,pb003,2,curated_category_tag_rule
+value protein snack,budget_protein,pb004,3,curated_category_tag_rule
+value protein snack,budget_protein,pb005,3,curated_category_tag_rule
+value protein snack,budget_protein,pb006,3,curated_category_tag_rule
+value protein snack,budget_protein,dy001,3,curated_category_tag_rule
+value protein snack,budget_protein,dy002,2,curated_category_tag_rule
+value protein snack,budget_protein,dy003,1,curated_category_tag_rule
+value protein snack,budget_protein,dy004,1,curated_category_tag_rule
+value protein snack,budget_protein,dy005,2,curated_category_tag_rule
+value protein snack,budget_protein,mk001,1,curated_category_tag_rule
+value protein snack,budget_protein,mk002,1,curated_category_tag_rule
+value protein snack,budget_protein,mk003,1,curated_category_tag_rule
+value protein snack,budget_protein,mk004,1,curated_category_tag_rule
+value protein snack,budget_protein,pbt001,3,curated_category_tag_rule
+value protein snack,budget_protein,pbt002,3,curated_category_tag_rule
+value protein snack,budget_protein,pbt003,2,curated_category_tag_rule
+value protein snack,budget_protein,pbt004,1,curated_category_tag_rule
+value protein snack,budget_protein,hs001,1,curated_category_tag_rule
+value protein snack,budget_protein,hs002,2,curated_category_tag_rule
+value protein snack,budget_protein,hs003,3,curated_category_tag_rule
+value protein snack,budget_protein,hs004,1,curated_category_tag_rule
+value protein snack,budget_protein,hs005,1,curated_category_tag_rule
+value protein snack,budget_protein,hs006,3,curated_category_tag_rule
+value protein snack,budget_protein,hs007,3,curated_category_tag_rule
+value protein snack,budget_protein,hs008,3,curated_category_tag_rule
+value protein snack,budget_protein,hs010,3,curated_category_tag_rule
+value protein snack,budget_protein,pb008,3,curated_category_tag_rule
+value protein snack,budget_protein,pbt003b,3,curated_category_tag_rule
+value protein snack,budget_protein,dy003b,2,curated_category_tag_rule
+value protein snack,budget_protein,hs011,2,curated_category_tag_rule
+value protein snack,budget_protein,mk005,1,curated_category_tag_rule
+value protein snack,budget_protein,pb009,2,curated_category_tag_rule
+value protein snack,budget_protein,hs012,3,curated_category_tag_rule
+value protein snack,budget_protein,cs003,0,curated_category_tag_rule
+value protein snack,budget_protein,cs002b,0,curated_category_tag_rule
+value protein snack,budget_protein,pt001,0,curated_category_tag_rule
+value protein snack,budget_protein,ic003,0,curated_category_tag_rule
+value protein snack,budget_protein,bi001,0,curated_category_tag_rule
+value protein snack,budget_protein,oc002,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb001,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb002,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb003,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb004,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb005,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb006,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy001,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy002,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy003,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy004,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy005,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,mk001,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,mk002,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,mk003,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,mk004,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,pbt001,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pbt002,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pbt003,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,pbt004,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs001,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs002,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs003,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs004,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs005,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs006,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs007,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs008,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs010,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb008,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,pbt003b,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,dy003b,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs011,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,mk005,1,curated_category_tag_rule
+cheap protein snacks,budget_protein,pb009,2,curated_category_tag_rule
+cheap protein snacks,budget_protein,hs012,3,curated_category_tag_rule
+cheap protein snacks,budget_protein,cs005,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,oc005,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,ic003,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,pt003,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,oc004,0,curated_category_tag_rule
+cheap protein snacks,budget_protein,oc003b,0,curated_category_tag_rule
+healthy snack,balanced_snack,dy001,1,curated_category_tag_rule
+healthy snack,balanced_snack,dy002,2,curated_category_tag_rule
+healthy snack,balanced_snack,dy003,2,curated_category_tag_rule
+healthy snack,balanced_snack,dy004,1,curated_category_tag_rule
+healthy snack,balanced_snack,dy005,2,curated_category_tag_rule
+healthy snack,balanced_snack,oc001,3,curated_category_tag_rule
+healthy snack,balanced_snack,oc002,3,curated_category_tag_rule
+healthy snack,balanced_snack,oc003,3,curated_category_tag_rule
+healthy snack,balanced_snack,oc004,2,curated_category_tag_rule
+healthy snack,balanced_snack,oc005,3,curated_category_tag_rule
+healthy snack,balanced_snack,oc006,3,curated_category_tag_rule
+healthy snack,balanced_snack,bi001,3,curated_category_tag_rule
+healthy snack,balanced_snack,bi002,2,curated_category_tag_rule
+healthy snack,balanced_snack,bi003,2,curated_category_tag_rule
+healthy snack,balanced_snack,bi004,1,curated_category_tag_rule
+healthy snack,balanced_snack,bi005,2,curated_category_tag_rule
+healthy snack,balanced_snack,dr001,1,curated_category_tag_rule
+healthy snack,balanced_snack,dr002,2,curated_category_tag_rule
+healthy snack,balanced_snack,dr003,1,curated_category_tag_rule
+healthy snack,balanced_snack,dr004,2,curated_category_tag_rule
+healthy snack,balanced_snack,dr005,1,curated_category_tag_rule
+healthy snack,balanced_snack,dr006,1,curated_category_tag_rule
+healthy snack,balanced_snack,hs001,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs002,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs003,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs004,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs005,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs006,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs007,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs008,2,curated_category_tag_rule
+healthy snack,balanced_snack,hs010,2,curated_category_tag_rule
+healthy snack,balanced_snack,dr007,3,curated_category_tag_rule
+healthy snack,balanced_snack,oc003b,3,curated_category_tag_rule
+healthy snack,balanced_snack,dy003b,1,curated_category_tag_rule
+healthy snack,balanced_snack,hs011,2,curated_category_tag_rule
+healthy snack,balanced_snack,bi002b,3,curated_category_tag_rule
+healthy snack,balanced_snack,hs012,3,curated_category_tag_rule
+healthy snack,balanced_snack,dr008,2,curated_category_tag_rule
+healthy snack,balanced_snack,oc004b,3,curated_category_tag_rule
+healthy snack,balanced_snack,pbt004,0,curated_category_tag_rule
+healthy snack,balanced_snack,pb009,0,curated_category_tag_rule
+healthy snack,balanced_snack,cs002b,0,curated_category_tag_rule
+healthy snack,balanced_snack,pb005,0,curated_category_tag_rule
+healthy snack,balanced_snack,pbt001,0,curated_category_tag_rule
+healthy snack,balanced_snack,pb003,0,curated_category_tag_rule
+balanced snack,balanced_snack,dy001,1,curated_category_tag_rule
+balanced snack,balanced_snack,dy002,2,curated_category_tag_rule
+balanced snack,balanced_snack,dy003,2,curated_category_tag_rule
+balanced snack,balanced_snack,dy004,1,curated_category_tag_rule
+balanced snack,balanced_snack,dy005,2,curated_category_tag_rule
+balanced snack,balanced_snack,oc001,3,curated_category_tag_rule
+balanced snack,balanced_snack,oc002,3,curated_category_tag_rule
+balanced snack,balanced_snack,oc003,3,curated_category_tag_rule
+balanced snack,balanced_snack,oc004,2,curated_category_tag_rule
+balanced snack,balanced_snack,oc005,3,curated_category_tag_rule
+balanced snack,balanced_snack,oc006,3,curated_category_tag_rule
+balanced snack,balanced_snack,bi001,3,curated_category_tag_rule
+balanced snack,balanced_snack,bi002,2,curated_category_tag_rule
+balanced snack,balanced_snack,bi003,2,curated_category_tag_rule
+balanced snack,balanced_snack,bi004,1,curated_category_tag_rule
+balanced snack,balanced_snack,bi005,2,curated_category_tag_rule
+balanced snack,balanced_snack,dr001,1,curated_category_tag_rule
+balanced snack,balanced_snack,dr002,2,curated_category_tag_rule
+balanced snack,balanced_snack,dr003,1,curated_category_tag_rule
+balanced snack,balanced_snack,dr004,2,curated_category_tag_rule
+balanced snack,balanced_snack,dr005,1,curated_category_tag_rule
+balanced snack,balanced_snack,dr006,1,curated_category_tag_rule
+balanced snack,balanced_snack,hs001,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs002,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs003,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs004,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs005,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs006,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs007,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs008,2,curated_category_tag_rule
+balanced snack,balanced_snack,hs010,2,curated_category_tag_rule
+balanced snack,balanced_snack,dr007,3,curated_category_tag_rule
+balanced snack,balanced_snack,oc003b,3,curated_category_tag_rule
+balanced snack,balanced_snack,dy003b,1,curated_category_tag_rule
+balanced snack,balanced_snack,hs011,2,curated_category_tag_rule
+balanced snack,balanced_snack,bi002b,3,curated_category_tag_rule
+balanced snack,balanced_snack,hs012,3,curated_category_tag_rule
+balanced snack,balanced_snack,dr008,2,curated_category_tag_rule
+balanced snack,balanced_snack,oc004b,3,curated_category_tag_rule
+balanced snack,balanced_snack,cs001,0,curated_category_tag_rule
+balanced snack,balanced_snack,pbt004,0,curated_category_tag_rule
+balanced snack,balanced_snack,cs005,0,curated_category_tag_rule
+balanced snack,balanced_snack,pt002,0,curated_category_tag_rule
+balanced snack,balanced_snack,cs003,0,curated_category_tag_rule
+balanced snack,balanced_snack,pbt002,0,curated_category_tag_rule
+oats breakfast,balanced_snack,dy001,1,curated_category_tag_rule
+oats breakfast,balanced_snack,dy002,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dy003,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dy004,1,curated_category_tag_rule
+oats breakfast,balanced_snack,dy005,2,curated_category_tag_rule
+oats breakfast,balanced_snack,oc001,3,curated_category_tag_rule
+oats breakfast,balanced_snack,oc002,3,curated_category_tag_rule
+oats breakfast,balanced_snack,oc003,3,curated_category_tag_rule
+oats breakfast,balanced_snack,oc004,2,curated_category_tag_rule
+oats breakfast,balanced_snack,oc005,3,curated_category_tag_rule
+oats breakfast,balanced_snack,oc006,3,curated_category_tag_rule
+oats breakfast,balanced_snack,bi001,3,curated_category_tag_rule
+oats breakfast,balanced_snack,bi002,2,curated_category_tag_rule
+oats breakfast,balanced_snack,bi003,2,curated_category_tag_rule
+oats breakfast,balanced_snack,bi004,1,curated_category_tag_rule
+oats breakfast,balanced_snack,bi005,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dr001,1,curated_category_tag_rule
+oats breakfast,balanced_snack,dr002,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dr003,1,curated_category_tag_rule
+oats breakfast,balanced_snack,dr004,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dr005,1,curated_category_tag_rule
+oats breakfast,balanced_snack,dr006,1,curated_category_tag_rule
+oats breakfast,balanced_snack,hs001,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs002,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs003,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs004,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs005,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs006,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs007,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs008,2,curated_category_tag_rule
+oats breakfast,balanced_snack,hs010,2,curated_category_tag_rule
+oats breakfast,balanced_snack,dr007,3,curated_category_tag_rule
+oats breakfast,balanced_snack,oc003b,3,curated_category_tag_rule
+oats breakfast,balanced_snack,dy003b,1,curated_category_tag_rule
+oats breakfast,balanced_snack,hs011,2,curated_category_tag_rule
+oats breakfast,balanced_snack,bi002b,3,curated_category_tag_rule
+oats breakfast,balanced_snack,hs012,3,curated_category_tag_rule
+oats breakfast,balanced_snack,dr008,2,curated_category_tag_rule
+oats breakfast,balanced_snack,oc004b,3,curated_category_tag_rule
+oats breakfast,balanced_snack,mk005,0,curated_category_tag_rule
+oats breakfast,balanced_snack,mk001,0,curated_category_tag_rule
+oats breakfast,balanced_snack,mk002,0,curated_category_tag_rule
+oats breakfast,balanced_snack,pb006,0,curated_category_tag_rule
+oats breakfast,balanced_snack,pb004,0,curated_category_tag_rule
+oats breakfast,balanced_snack,ic002,0,curated_category_tag_rule
+muesli,balanced_snack,dy001,1,curated_category_tag_rule
+muesli,balanced_snack,dy002,2,curated_category_tag_rule
+muesli,balanced_snack,dy003,2,curated_category_tag_rule
+muesli,balanced_snack,dy004,1,curated_category_tag_rule
+muesli,balanced_snack,dy005,2,curated_category_tag_rule
+muesli,balanced_snack,oc001,3,curated_category_tag_rule
+muesli,balanced_snack,oc002,3,curated_category_tag_rule
+muesli,balanced_snack,oc003,3,curated_category_tag_rule
+muesli,balanced_snack,oc004,2,curated_category_tag_rule
+muesli,balanced_snack,oc005,3,curated_category_tag_rule
+muesli,balanced_snack,oc006,3,curated_category_tag_rule
+muesli,balanced_snack,bi001,3,curated_category_tag_rule
+muesli,balanced_snack,bi002,2,curated_category_tag_rule
+muesli,balanced_snack,bi003,2,curated_category_tag_rule
+muesli,balanced_snack,bi004,1,curated_category_tag_rule
+muesli,balanced_snack,bi005,2,curated_category_tag_rule
+muesli,balanced_snack,dr001,1,curated_category_tag_rule
+muesli,balanced_snack,dr002,2,curated_category_tag_rule
+muesli,balanced_snack,dr003,1,curated_category_tag_rule
+muesli,balanced_snack,dr004,2,curated_category_tag_rule
+muesli,balanced_snack,dr005,1,curated_category_tag_rule
+muesli,balanced_snack,dr006,1,curated_category_tag_rule
+muesli,balanced_snack,hs001,3,curated_category_tag_rule
+muesli,balanced_snack,hs002,3,curated_category_tag_rule
+muesli,balanced_snack,hs003,3,curated_category_tag_rule
+muesli,balanced_snack,hs004,3,curated_category_tag_rule
+muesli,balanced_snack,hs005,3,curated_category_tag_rule
+muesli,balanced_snack,hs006,3,curated_category_tag_rule
+muesli,balanced_snack,hs007,3,curated_category_tag_rule
+muesli,balanced_snack,hs008,2,curated_category_tag_rule
+muesli,balanced_snack,hs010,2,curated_category_tag_rule
+muesli,balanced_snack,dr007,3,curated_category_tag_rule
+muesli,balanced_snack,oc003b,3,curated_category_tag_rule
+muesli,balanced_snack,dy003b,1,curated_category_tag_rule
+muesli,balanced_snack,hs011,2,curated_category_tag_rule
+muesli,balanced_snack,bi002b,3,curated_category_tag_rule
+muesli,balanced_snack,hs012,3,curated_category_tag_rule
+muesli,balanced_snack,dr008,2,curated_category_tag_rule
+muesli,balanced_snack,oc004b,3,curated_category_tag_rule
+muesli,balanced_snack,cs005,0,curated_category_tag_rule
+muesli,balanced_snack,mk001,0,curated_category_tag_rule
+muesli,balanced_snack,ic004,0,curated_category_tag_rule
+granola,balanced_snack,dy001,1,curated_category_tag_rule
+granola,balanced_snack,dy002,2,curated_category_tag_rule
+granola,balanced_snack,dy003,2,curated_category_tag_rule
+granola,balanced_snack,dy004,1,curated_category_tag_rule
+granola,balanced_snack,dy005,2,curated_category_tag_rule
+granola,balanced_snack,oc001,3,curated_category_tag_rule
+granola,balanced_snack,oc002,3,curated_category_tag_rule
+granola,balanced_snack,oc003,3,curated_category_tag_rule
+granola,balanced_snack,oc004,2,curated_category_tag_rule
+granola,balanced_snack,oc005,3,curated_category_tag_rule
+granola,balanced_snack,oc006,3,curated_category_tag_rule
+granola,balanced_snack,bi001,3,curated_category_tag_rule
+granola,balanced_snack,bi002,2,curated_category_tag_rule
+granola,balanced_snack,bi003,2,curated_category_tag_rule
+granola,balanced_snack,bi004,1,curated_category_tag_rule
+granola,balanced_snack,bi005,2,curated_category_tag_rule
+granola,balanced_snack,dr001,1,curated_category_tag_rule
+granola,balanced_snack,dr002,2,curated_category_tag_rule
+granola,balanced_snack,dr003,1,curated_category_tag_rule
+granola,balanced_snack,dr004,2,curated_category_tag_rule
+granola,balanced_snack,dr005,1,curated_category_tag_rule
+granola,balanced_snack,dr006,1,curated_category_tag_rule
+granola,balanced_snack,hs001,3,curated_category_tag_rule
+granola,balanced_snack,hs002,3,curated_category_tag_rule
+granola,balanced_snack,hs003,3,curated_category_tag_rule
+granola,balanced_snack,hs004,3,curated_category_tag_rule
+granola,balanced_snack,hs005,3,curated_category_tag_rule
+granola,balanced_snack,hs006,3,curated_category_tag_rule
+granola,balanced_snack,hs007,3,curated_category_tag_rule
+granola,balanced_snack,hs008,2,curated_category_tag_rule
+granola,balanced_snack,hs010,2,curated_category_tag_rule
+granola,balanced_snack,dr007,3,curated_category_tag_rule
+granola,balanced_snack,oc003b,3,curated_category_tag_rule
+granola,balanced_snack,dy003b,1,curated_category_tag_rule
+granola,balanced_snack,hs011,2,curated_category_tag_rule
+granola,balanced_snack,bi002b,3,curated_category_tag_rule
+granola,balanced_snack,hs012,3,curated_category_tag_rule
+granola,balanced_snack,dr008,2,curated_category_tag_rule
+granola,balanced_snack,oc004b,3,curated_category_tag_rule
+granola,balanced_snack,pbt004,0,curated_category_tag_rule
+granola,balanced_snack,pt004,0,curated_category_tag_rule
+granola,balanced_snack,pb004,0,curated_category_tag_rule
+morning snack,balanced_snack,dy001,1,curated_category_tag_rule
+morning snack,balanced_snack,dy002,2,curated_category_tag_rule
+morning snack,balanced_snack,dy003,2,curated_category_tag_rule
+morning snack,balanced_snack,dy004,1,curated_category_tag_rule
+morning snack,balanced_snack,dy005,2,curated_category_tag_rule
+morning snack,balanced_snack,oc001,3,curated_category_tag_rule
+morning snack,balanced_snack,oc002,3,curated_category_tag_rule
+morning snack,balanced_snack,oc003,3,curated_category_tag_rule
+morning snack,balanced_snack,oc004,2,curated_category_tag_rule
+morning snack,balanced_snack,oc005,3,curated_category_tag_rule
+morning snack,balanced_snack,oc006,3,curated_category_tag_rule
+morning snack,balanced_snack,bi001,3,curated_category_tag_rule
+morning snack,balanced_snack,bi002,2,curated_category_tag_rule
+morning snack,balanced_snack,bi003,2,curated_category_tag_rule
+morning snack,balanced_snack,bi004,1,curated_category_tag_rule
+morning snack,balanced_snack,bi005,2,curated_category_tag_rule
+morning snack,balanced_snack,dr001,1,curated_category_tag_rule
+morning snack,balanced_snack,dr002,2,curated_category_tag_rule
+morning snack,balanced_snack,dr003,1,curated_category_tag_rule
+morning snack,balanced_snack,dr004,2,curated_category_tag_rule
+morning snack,balanced_snack,dr005,1,curated_category_tag_rule
+morning snack,balanced_snack,dr006,1,curated_category_tag_rule
+morning snack,balanced_snack,hs001,3,curated_category_tag_rule
+morning snack,balanced_snack,hs002,3,curated_category_tag_rule
+morning snack,balanced_snack,hs003,3,curated_category_tag_rule
+morning snack,balanced_snack,hs004,3,curated_category_tag_rule
+morning snack,balanced_snack,hs005,3,curated_category_tag_rule
+morning snack,balanced_snack,hs006,3,curated_category_tag_rule
+morning snack,balanced_snack,hs007,3,curated_category_tag_rule
+morning snack,balanced_snack,hs008,2,curated_category_tag_rule
+morning snack,balanced_snack,hs010,2,curated_category_tag_rule
+morning snack,balanced_snack,dr007,3,curated_category_tag_rule
+morning snack,balanced_snack,oc003b,3,curated_category_tag_rule
+morning snack,balanced_snack,dy003b,1,curated_category_tag_rule
+morning snack,balanced_snack,hs011,2,curated_category_tag_rule
+morning snack,balanced_snack,bi002b,3,curated_category_tag_rule
+morning snack,balanced_snack,hs012,3,curated_category_tag_rule
+morning snack,balanced_snack,dr008,2,curated_category_tag_rule
+morning snack,balanced_snack,oc004b,3,curated_category_tag_rule
+morning snack,balanced_snack,pb006,0,curated_category_tag_rule
+morning snack,balanced_snack,cs003,0,curated_category_tag_rule
+morning snack,balanced_snack,pbt004,0,curated_category_tag_rule
+morning snack,balanced_snack,mk004,0,curated_category_tag_rule
+morning snack,balanced_snack,pt004,0,curated_category_tag_rule
+morning snack,balanced_snack,ic002b,0,curated_category_tag_rule
+nutritious snack,balanced_snack,dy001,1,curated_category_tag_rule
+nutritious snack,balanced_snack,dy002,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dy003,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dy004,1,curated_category_tag_rule
+nutritious snack,balanced_snack,dy005,2,curated_category_tag_rule
+nutritious snack,balanced_snack,oc001,3,curated_category_tag_rule
+nutritious snack,balanced_snack,oc002,3,curated_category_tag_rule
+nutritious snack,balanced_snack,oc003,3,curated_category_tag_rule
+nutritious snack,balanced_snack,oc004,2,curated_category_tag_rule
+nutritious snack,balanced_snack,oc005,3,curated_category_tag_rule
+nutritious snack,balanced_snack,oc006,3,curated_category_tag_rule
+nutritious snack,balanced_snack,bi001,3,curated_category_tag_rule
+nutritious snack,balanced_snack,bi002,2,curated_category_tag_rule
+nutritious snack,balanced_snack,bi003,2,curated_category_tag_rule
+nutritious snack,balanced_snack,bi004,1,curated_category_tag_rule
+nutritious snack,balanced_snack,bi005,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dr001,1,curated_category_tag_rule
+nutritious snack,balanced_snack,dr002,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dr003,1,curated_category_tag_rule
+nutritious snack,balanced_snack,dr004,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dr005,1,curated_category_tag_rule
+nutritious snack,balanced_snack,dr006,1,curated_category_tag_rule
+nutritious snack,balanced_snack,hs001,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs002,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs003,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs004,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs005,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs006,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs007,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs008,2,curated_category_tag_rule
+nutritious snack,balanced_snack,hs010,2,curated_category_tag_rule
+nutritious snack,balanced_snack,dr007,3,curated_category_tag_rule
+nutritious snack,balanced_snack,oc003b,3,curated_category_tag_rule
+nutritious snack,balanced_snack,dy003b,1,curated_category_tag_rule
+nutritious snack,balanced_snack,hs011,2,curated_category_tag_rule
+nutritious snack,balanced_snack,bi002b,3,curated_category_tag_rule
+nutritious snack,balanced_snack,hs012,3,curated_category_tag_rule
+nutritious snack,balanced_snack,dr008,2,curated_category_tag_rule
+nutritious snack,balanced_snack,oc004b,3,curated_category_tag_rule
+nutritious snack,balanced_snack,cs002,0,curated_category_tag_rule
+nutritious snack,balanced_snack,pb006,0,curated_category_tag_rule
+nutritious snack,balanced_snack,cs002b,0,curated_category_tag_rule
+nutritious snack,balanced_snack,mk001,0,curated_category_tag_rule
+nutritious snack,balanced_snack,pbt002,0,curated_category_tag_rule
+nutritious snack,balanced_snack,pb002,0,curated_category_tag_rule
+high fiber snack,balanced_snack,dy001,1,curated_category_tag_rule
+high fiber snack,balanced_snack,dy002,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dy003,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dy004,1,curated_category_tag_rule
+high fiber snack,balanced_snack,dy005,2,curated_category_tag_rule
+high fiber snack,balanced_snack,oc001,3,curated_category_tag_rule
+high fiber snack,balanced_snack,oc002,3,curated_category_tag_rule
+high fiber snack,balanced_snack,oc003,3,curated_category_tag_rule
+high fiber snack,balanced_snack,oc004,2,curated_category_tag_rule
+high fiber snack,balanced_snack,oc005,3,curated_category_tag_rule
+high fiber snack,balanced_snack,oc006,3,curated_category_tag_rule
+high fiber snack,balanced_snack,bi001,3,curated_category_tag_rule
+high fiber snack,balanced_snack,bi002,2,curated_category_tag_rule
+high fiber snack,balanced_snack,bi003,2,curated_category_tag_rule
+high fiber snack,balanced_snack,bi004,1,curated_category_tag_rule
+high fiber snack,balanced_snack,bi005,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dr001,1,curated_category_tag_rule
+high fiber snack,balanced_snack,dr002,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dr003,1,curated_category_tag_rule
+high fiber snack,balanced_snack,dr004,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dr005,1,curated_category_tag_rule
+high fiber snack,balanced_snack,dr006,1,curated_category_tag_rule
+high fiber snack,balanced_snack,hs001,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs002,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs003,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs004,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs005,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs006,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs007,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs008,2,curated_category_tag_rule
+high fiber snack,balanced_snack,hs010,2,curated_category_tag_rule
+high fiber snack,balanced_snack,dr007,3,curated_category_tag_rule
+high fiber snack,balanced_snack,oc003b,3,curated_category_tag_rule
+high fiber snack,balanced_snack,dy003b,1,curated_category_tag_rule
+high fiber snack,balanced_snack,hs011,2,curated_category_tag_rule
+high fiber snack,balanced_snack,bi002b,3,curated_category_tag_rule
+high fiber snack,balanced_snack,hs012,3,curated_category_tag_rule
+high fiber snack,balanced_snack,dr008,2,curated_category_tag_rule
+high fiber snack,balanced_snack,oc004b,3,curated_category_tag_rule
+high fiber snack,balanced_snack,cs003,0,curated_category_tag_rule
+high fiber snack,balanced_snack,pb009,0,curated_category_tag_rule
+high fiber snack,balanced_snack,pbt001,0,curated_category_tag_rule
+high fiber snack,balanced_snack,pt002,0,curated_category_tag_rule
+high fiber snack,balanced_snack,pbt004,0,curated_category_tag_rule
+high fiber snack,balanced_snack,cs002,0,curated_category_tag_rule
+protein snack,balanced_snack,dy001,1,curated_category_tag_rule
+protein snack,balanced_snack,dy002,2,curated_category_tag_rule
+protein snack,balanced_snack,dy003,2,curated_category_tag_rule
+protein snack,balanced_snack,dy004,1,curated_category_tag_rule
+protein snack,balanced_snack,dy005,2,curated_category_tag_rule
+protein snack,balanced_snack,oc001,3,curated_category_tag_rule
+protein snack,balanced_snack,oc002,3,curated_category_tag_rule
+protein snack,balanced_snack,oc003,3,curated_category_tag_rule
+protein snack,balanced_snack,oc004,2,curated_category_tag_rule
+protein snack,balanced_snack,oc005,3,curated_category_tag_rule
+protein snack,balanced_snack,oc006,3,curated_category_tag_rule
+protein snack,balanced_snack,bi001,3,curated_category_tag_rule
+protein snack,balanced_snack,bi002,2,curated_category_tag_rule
+protein snack,balanced_snack,bi003,2,curated_category_tag_rule
+protein snack,balanced_snack,bi004,1,curated_category_tag_rule
+protein snack,balanced_snack,bi005,2,curated_category_tag_rule
+protein snack,balanced_snack,dr001,1,curated_category_tag_rule
+protein snack,balanced_snack,dr002,2,curated_category_tag_rule
+protein snack,balanced_snack,dr003,1,curated_category_tag_rule
+protein snack,balanced_snack,dr004,2,curated_category_tag_rule
+protein snack,balanced_snack,dr005,1,curated_category_tag_rule
+protein snack,balanced_snack,dr006,1,curated_category_tag_rule
+protein snack,balanced_snack,hs001,3,curated_category_tag_rule
+protein snack,balanced_snack,hs002,3,curated_category_tag_rule
+protein snack,balanced_snack,hs003,3,curated_category_tag_rule
+protein snack,balanced_snack,hs004,3,curated_category_tag_rule
+protein snack,balanced_snack,hs005,3,curated_category_tag_rule
+protein snack,balanced_snack,hs006,3,curated_category_tag_rule
+protein snack,balanced_snack,hs007,3,curated_category_tag_rule
+protein snack,balanced_snack,hs008,2,curated_category_tag_rule
+protein snack,balanced_snack,hs010,2,curated_category_tag_rule
+protein snack,balanced_snack,dr007,3,curated_category_tag_rule
+protein snack,balanced_snack,oc003b,3,curated_category_tag_rule
+protein snack,balanced_snack,dy003b,1,curated_category_tag_rule
+protein snack,balanced_snack,hs011,2,curated_category_tag_rule
+protein snack,balanced_snack,bi002b,3,curated_category_tag_rule
+protein snack,balanced_snack,hs012,3,curated_category_tag_rule
+protein snack,balanced_snack,dr008,2,curated_category_tag_rule
+protein snack,balanced_snack,oc004b,3,curated_category_tag_rule
+protein snack,balanced_snack,pbt001,0,curated_category_tag_rule
+protein snack,balanced_snack,cs004,0,curated_category_tag_rule
+protein snack,balanced_snack,ic003,0,curated_category_tag_rule
+protein snack,balanced_snack,pt004,0,curated_category_tag_rule
+protein snack,balanced_snack,pt004b,0,curated_category_tag_rule
+protein snack,balanced_snack,mk003,0,curated_category_tag_rule
+healthy breakfast,weight_loss,dy001,3,curated_category_tag_rule
+healthy breakfast,weight_loss,dy002,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dy003,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dy004,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dy005,2,curated_category_tag_rule
+healthy breakfast,weight_loss,pt001,1,curated_category_tag_rule
+healthy breakfast,weight_loss,pt002,2,curated_category_tag_rule
+healthy breakfast,weight_loss,pt003,3,curated_category_tag_rule
+healthy breakfast,weight_loss,pt004,3,curated_category_tag_rule
+healthy breakfast,weight_loss,oc001,2,curated_category_tag_rule
+healthy breakfast,weight_loss,oc002,1,curated_category_tag_rule
+healthy breakfast,weight_loss,oc003,1,curated_category_tag_rule
+healthy breakfast,weight_loss,oc004,2,curated_category_tag_rule
+healthy breakfast,weight_loss,oc005,1,curated_category_tag_rule
+healthy breakfast,weight_loss,oc006,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dr001,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dr002,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dr003,1,curated_category_tag_rule
+healthy breakfast,weight_loss,dr004,3,curated_category_tag_rule
+healthy breakfast,weight_loss,dr005,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dr006,2,curated_category_tag_rule
+healthy breakfast,weight_loss,hs001,1,curated_category_tag_rule
+healthy breakfast,weight_loss,hs002,2,curated_category_tag_rule
+healthy breakfast,weight_loss,hs003,1,curated_category_tag_rule
+healthy breakfast,weight_loss,hs004,1,curated_category_tag_rule
+healthy breakfast,weight_loss,hs005,1,curated_category_tag_rule
+healthy breakfast,weight_loss,hs006,2,curated_category_tag_rule
+healthy breakfast,weight_loss,hs007,1,curated_category_tag_rule
+healthy breakfast,weight_loss,hs008,2,curated_category_tag_rule
+healthy breakfast,weight_loss,hs010,1,curated_category_tag_rule
+healthy breakfast,weight_loss,dr007,3,curated_category_tag_rule
+healthy breakfast,weight_loss,oc003b,2,curated_category_tag_rule
+healthy breakfast,weight_loss,dy003b,2,curated_category_tag_rule
+healthy breakfast,weight_loss,hs011,1,curated_category_tag_rule
+healthy breakfast,weight_loss,pt004b,3,curated_category_tag_rule
+healthy breakfast,weight_loss,hs012,1,curated_category_tag_rule
+healthy breakfast,weight_loss,dr008,3,curated_category_tag_rule
+healthy breakfast,weight_loss,oc004b,1,curated_category_tag_rule
+healthy breakfast,weight_loss,mk002,0,curated_category_tag_rule
+healthy breakfast,weight_loss,mk005,0,curated_category_tag_rule
+healthy breakfast,weight_loss,bi001,0,curated_category_tag_rule
+healthy breakfast,weight_loss,bi002b,0,curated_category_tag_rule
+healthy breakfast,weight_loss,ic002b,0,curated_category_tag_rule
+healthy breakfast,weight_loss,cs005,0,curated_category_tag_rule
+low sugar protein,muscle_gain,pb001,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb002,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb003,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb004,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb005,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb006,2,curated_category_tag_rule
+low sugar protein,muscle_gain,dy001,2,curated_category_tag_rule
+low sugar protein,muscle_gain,dy002,2,curated_category_tag_rule
+low sugar protein,muscle_gain,dy003,1,curated_category_tag_rule
+low sugar protein,muscle_gain,dy004,1,curated_category_tag_rule
+low sugar protein,muscle_gain,dy005,2,curated_category_tag_rule
+low sugar protein,muscle_gain,pt001,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pt002,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pt003,1,curated_category_tag_rule
+low sugar protein,muscle_gain,pt004,1,curated_category_tag_rule
+low sugar protein,muscle_gain,pbt001,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pbt002,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pbt003,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pbt004,1,curated_category_tag_rule
+low sugar protein,muscle_gain,hs001,1,curated_category_tag_rule
+low sugar protein,muscle_gain,hs002,1,curated_category_tag_rule
+low sugar protein,muscle_gain,hs003,3,curated_category_tag_rule
+low sugar protein,muscle_gain,hs004,1,curated_category_tag_rule
+low sugar protein,muscle_gain,hs005,1,curated_category_tag_rule
+low sugar protein,muscle_gain,hs006,3,curated_category_tag_rule
+low sugar protein,muscle_gain,hs007,3,curated_category_tag_rule
+low sugar protein,muscle_gain,hs008,2,curated_category_tag_rule
+low sugar protein,muscle_gain,hs010,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pb008,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pbt003b,3,curated_category_tag_rule
+low sugar protein,muscle_gain,dy003b,2,curated_category_tag_rule
+low sugar protein,muscle_gain,hs011,3,curated_category_tag_rule
+low sugar protein,muscle_gain,pt004b,1,curated_category_tag_rule
+low sugar protein,muscle_gain,pb009,3,curated_category_tag_rule
+low sugar protein,muscle_gain,hs012,2,curated_category_tag_rule
+low sugar protein,muscle_gain,bi001,0,curated_category_tag_rule
+low sugar protein,muscle_gain,ic003,0,curated_category_tag_rule
+low sugar protein,muscle_gain,dr008,0,curated_category_tag_rule
+low sugar protein,muscle_gain,cs002,0,curated_category_tag_rule
+low sugar protein,muscle_gain,bi002b,0,curated_category_tag_rule
+low sugar protein,muscle_gain,oc004b,0,curated_category_tag_rule
+budget snack,balanced_snack,dy001,1,curated_category_tag_rule
+budget snack,balanced_snack,dy002,2,curated_category_tag_rule
+budget snack,balanced_snack,dy003,2,curated_category_tag_rule
+budget snack,balanced_snack,dy004,1,curated_category_tag_rule
+budget snack,balanced_snack,dy005,2,curated_category_tag_rule
+budget snack,balanced_snack,oc001,3,curated_category_tag_rule
+budget snack,balanced_snack,oc002,3,curated_category_tag_rule
+budget snack,balanced_snack,oc003,3,curated_category_tag_rule
+budget snack,balanced_snack,oc004,2,curated_category_tag_rule
+budget snack,balanced_snack,oc005,3,curated_category_tag_rule
+budget snack,balanced_snack,oc006,3,curated_category_tag_rule
+budget snack,balanced_snack,bi001,3,curated_category_tag_rule
+budget snack,balanced_snack,bi002,2,curated_category_tag_rule
+budget snack,balanced_snack,bi003,2,curated_category_tag_rule
+budget snack,balanced_snack,bi004,1,curated_category_tag_rule
+budget snack,balanced_snack,bi005,2,curated_category_tag_rule
+budget snack,balanced_snack,dr001,1,curated_category_tag_rule
+budget snack,balanced_snack,dr002,2,curated_category_tag_rule
+budget snack,balanced_snack,dr003,1,curated_category_tag_rule
+budget snack,balanced_snack,dr004,2,curated_category_tag_rule
+budget snack,balanced_snack,dr005,1,curated_category_tag_rule
+budget snack,balanced_snack,dr006,1,curated_category_tag_rule
+budget snack,balanced_snack,hs001,3,curated_category_tag_rule
+budget snack,balanced_snack,hs002,3,curated_category_tag_rule
+budget snack,balanced_snack,hs003,3,curated_category_tag_rule
+budget snack,balanced_snack,hs004,3,curated_category_tag_rule
+budget snack,balanced_snack,hs005,3,curated_category_tag_rule
+budget snack,balanced_snack,hs006,3,curated_category_tag_rule
+budget snack,balanced_snack,hs007,3,curated_category_tag_rule
+budget snack,balanced_snack,hs008,2,curated_category_tag_rule
+budget snack,balanced_snack,hs010,2,curated_category_tag_rule
+budget snack,balanced_snack,dr007,3,curated_category_tag_rule
+budget snack,balanced_snack,oc003b,3,curated_category_tag_rule
+budget snack,balanced_snack,dy003b,1,curated_category_tag_rule
+budget snack,balanced_snack,hs011,2,curated_category_tag_rule
+budget snack,balanced_snack,bi002b,3,curated_category_tag_rule
+budget snack,balanced_snack,hs012,3,curated_category_tag_rule
+budget snack,balanced_snack,dr008,2,curated_category_tag_rule
+budget snack,balanced_snack,oc004b,3,curated_category_tag_rule
+budget snack,balanced_snack,cs002b,0,curated_category_tag_rule
+budget snack,balanced_snack,cs004,0,curated_category_tag_rule
+budget snack,balanced_snack,pbt004,0,curated_category_tag_rule
+budget snack,balanced_snack,cs005,0,curated_category_tag_rule
+budget snack,balanced_snack,ic002b,0,curated_category_tag_rule
+budget snack,balanced_snack,mk004,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy001,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy002,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy003,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy004,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy005,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pt001,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pt002,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pt003,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pt004,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,mk001,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,mk002,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,mk003,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,mk004,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc001,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc002,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc003,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc004,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc005,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc006,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr001,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr002,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr003,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr004,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr005,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr006,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs001,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs002,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs003,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs004,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs005,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs006,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs007,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs008,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs010,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr007,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc003b,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dy003b,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs011,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,mk005,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pt004b,2,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,hs012,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,dr008,3,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,oc004b,1,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,ic002b,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pbt003,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pb002,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,ic002,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pb006,0,curated_category_tag_rule
+low sugar high protein,diabetic_friendly,pbt002,0,curated_category_tag_rule
+protein value,budget_protein,pb001,3,curated_category_tag_rule
+protein value,budget_protein,pb002,3,curated_category_tag_rule
+protein value,budget_protein,pb003,2,curated_category_tag_rule
+protein value,budget_protein,pb004,3,curated_category_tag_rule
+protein value,budget_protein,pb005,3,curated_category_tag_rule
+protein value,budget_protein,pb006,3,curated_category_tag_rule
+protein value,budget_protein,dy001,3,curated_category_tag_rule
+protein value,budget_protein,dy002,2,curated_category_tag_rule
+protein value,budget_protein,dy003,1,curated_category_tag_rule
+protein value,budget_protein,dy004,1,curated_category_tag_rule
+protein value,budget_protein,dy005,2,curated_category_tag_rule
+protein value,budget_protein,mk001,1,curated_category_tag_rule
+protein value,budget_protein,mk002,1,curated_category_tag_rule
+protein value,budget_protein,mk003,1,curated_category_tag_rule
+protein value,budget_protein,mk004,1,curated_category_tag_rule
+protein value,budget_protein,pbt001,3,curated_category_tag_rule
+protein value,budget_protein,pbt002,3,curated_category_tag_rule
+protein value,budget_protein,pbt003,2,curated_category_tag_rule
+protein value,budget_protein,pbt004,1,curated_category_tag_rule
+protein value,budget_protein,hs001,1,curated_category_tag_rule
+protein value,budget_protein,hs002,2,curated_category_tag_rule
+protein value,budget_protein,hs003,3,curated_category_tag_rule
+protein value,budget_protein,hs004,1,curated_category_tag_rule
+protein value,budget_protein,hs005,1,curated_category_tag_rule
+protein value,budget_protein,hs006,3,curated_category_tag_rule
+protein value,budget_protein,hs007,3,curated_category_tag_rule
+protein value,budget_protein,hs008,3,curated_category_tag_rule
+protein value,budget_protein,hs010,3,curated_category_tag_rule
+protein value,budget_protein,pb008,3,curated_category_tag_rule
+protein value,budget_protein,pbt003b,3,curated_category_tag_rule
+protein value,budget_protein,dy003b,2,curated_category_tag_rule
+protein value,budget_protein,hs011,2,curated_category_tag_rule
+protein value,budget_protein,mk005,1,curated_category_tag_rule
+protein value,budget_protein,pb009,2,curated_category_tag_rule
+protein value,budget_protein,hs012,3,curated_category_tag_rule
+protein value,budget_protein,oc005,0,curated_category_tag_rule
+protein value,budget_protein,pt001,0,curated_category_tag_rule
+protein value,budget_protein,ic003,0,curated_category_tag_rule
+protein value,budget_protein,oc006,0,curated_category_tag_rule
+protein value,budget_protein,dr001,0,curated_category_tag_rule
+protein value,budget_protein,oc003b,0,curated_category_tag_rule

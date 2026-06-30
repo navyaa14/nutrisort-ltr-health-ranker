@@ -1,0 +1,19 @@
+[
+  "query_product_text_match",
+  "category_match",
+  "tag_match_count",
+  "protein_per_calorie",
+  "protein_per_rupee",
+  "calories_normalized",
+  "sugar_normalized",
+  "price_normalized",
+  "discount_percent",
+  "popularity_score",
+  "rating",
+  "delivery_minutes",
+  "in_stock",
+  "user_goal_match",
+  "is_high_protein",
+  "is_low_sugar",
+  "is_budget_friendly"
+]
