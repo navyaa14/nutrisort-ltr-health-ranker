@@ -74,11 +74,6 @@ npm test         # 10 unit tests
 npm run build    # production bundle
 ```
 
-## Tech Stack
-
-React 19 + TypeScript · Tailwind CSS v4 · Vite 8 · Vitest · Lucide React
-
----
 
 ## Future Scope
 
